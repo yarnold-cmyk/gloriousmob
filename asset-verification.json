@@ -1,0 +1,3054 @@
+{
+  "Assets/images/back-baekho.webp": {
+    "bytes": 641390,
+    "sha256": "4c6d85365dbcfb763d21feeec14212b74a0036a7ff713f8b701d6b5a30195a0d"
+  },
+  "Assets/images/back-chaos.webp": {
+    "bytes": 451638,
+    "sha256": "3d23ddfef4fbd5a7a27d55b18b300e0b8a248f8600afc1f81c6b3c8300aea885"
+  },
+  "Assets/images/back-cheongryong.webp": {
+    "bytes": 658940,
+    "sha256": "9e99664650a863e66be5c2ce06dbb56ee419f39d1b29d64905ff44d98d531fa5"
+  },
+  "Assets/images/back-dokkaebi.webp": {
+    "bytes": 309034,
+    "sha256": "fd016dacf64e2d8816e663a65349db9c85c5babf64048f27dcff9f38853a6f82"
+  },
+  "Assets/images/back-dumangan.webp": {
+    "bytes": 446724,
+    "sha256": "086ff71178d87d964fdcca45165ade8cba09f96ea0185d35451cca875280218f"
+  },
+  "Assets/images/back-erawan.webp": {
+    "bytes": 671370,
+    "sha256": "8d67fd2ff98bb3d949bfe457656f47a576a9cb65855f0be84b2fffc8aa7d2cb8"
+  },
+  "Assets/images/back-falak.webp": {
+    "bytes": 487696,
+    "sha256": "2230ab651ce5bc2696eb834cddba9a91db519675b9a1ba2e71eee97cc5b3e81c"
+  },
+  "Assets/images/back-hanuman.webp": {
+    "bytes": 665934,
+    "sha256": "adfad5f8375b0654d7330d631ddd6040d683b0670094ef855ab76f54979f6c5d"
+  },
+  "Assets/images/back-hotei.webp": {
+    "bytes": 517358,
+    "sha256": "bfb79582c54d2dd7971388c3b916fd0d086921c3da87d2dfd095f1a8f16b2487"
+  },
+  "Assets/images/back-hyeonmu.webp": {
+    "bytes": 318454,
+    "sha256": "071f0e7048fed4f426d411e08d0426eb3b48099c82b5110cd0b301d4180237a1"
+  },
+  "Assets/images/back-jujak.webp": {
+    "bytes": 314660,
+    "sha256": "f6a1470f90bc3fc3c70a483982128a70b91afb9347059e44f08486fc740e5079"
+  },
+  "Assets/images/back-krating.webp": {
+    "bytes": 647508,
+    "sha256": "84d596074947e46cee5682b95c8ddb9fcbaf21eddfd3f10e8c46a56d4ee027f5"
+  },
+  "Assets/images/back-malingee.webp": {
+    "bytes": 416680,
+    "sha256": "0e83d9678faecdd4549a15a7734eba2c1b7fa592f8a6331c32a962f787e2151a"
+  },
+  "Assets/images/back-mictlantecuhtli.webp": {
+    "bytes": 402586,
+    "sha256": "621d3606a195d74b7d730c8a8ec4b93c1bf52ba322659594f684c0e654b441fb"
+  },
+  "Assets/images/back-payak.webp": {
+    "bytes": 656570,
+    "sha256": "f2436c8a4b26d5bcd8b7b3f3de52fedaf40528b8a2fb7f430edfd231aab75a03"
+  },
+  "Assets/images/back-rahu.webp": {
+    "bytes": 394866,
+    "sha256": "f0fa848964fbaaa66610c2e8e5b9a0ace308a7e8201f02da16ebf5029af3e459"
+  },
+  "Assets/images/back-sila.webp": {
+    "bytes": 368588,
+    "sha256": "b3483aa29e1825351bb8ebbff2464336b7ba03393129b816170a907466fec223"
+  },
+  "Assets/images/back-talagan.webp": {
+    "bytes": 463638,
+    "sha256": "6e150bf7f73a45f64ad1eb55c3c0c9445cec8737ccad8743cc3eaa20719692a9"
+  },
+  "Assets/images/back-whiro.webp": {
+    "bytes": 371616,
+    "sha256": "c82484fa022d3b9655956d4e655597119c786978708431a80b03364afcbcb1a8"
+  },
+  "Assets/images/back-yaksha.webp": {
+    "bytes": 662500,
+    "sha256": "a03e2a345b8e66e9eec60887abe37d344aca3aa43938f25a157e6d80aa5ebd32"
+  },
+  "Assets/images/clean-front-baekho.webp": {
+    "bytes": 476362,
+    "sha256": "84ae68b9e9593930784b1a37c659d205893f8ac9c31aad440b62026aa461a1eb"
+  },
+  "Assets/images/clean-front-chaos.webp": {
+    "bytes": 490148,
+    "sha256": "fdf88bdda5dd12066d5f02b0e91b6b622782b4f4d524294b3c6c0e42cc5caeb2"
+  },
+  "Assets/images/clean-front-cheongryong.webp": {
+    "bytes": 430320,
+    "sha256": "5c0161729b96f95dd69b3a853fde629b133bd9c358bf4da6c99aeec5397104dc"
+  },
+  "Assets/images/clean-front-dokkaebi.webp": {
+    "bytes": 437490,
+    "sha256": "e43a16ecf5248f7f7884a7c8858bcec58b7bd2a94ea698911f69857b9c544787"
+  },
+  "Assets/images/clean-front-dumangan.webp": {
+    "bytes": 538268,
+    "sha256": "b671c81b92f1844e1d774aec39a0adb9eccffa9ecadb2b8a25a89e34b9b723ec"
+  },
+  "Assets/images/clean-front-erawan.webp": {
+    "bytes": 440344,
+    "sha256": "7fe9a8fe3b79e62d9f9d63ffe258563c07fd790eb8df56b4e198de0c4a8a1d30"
+  },
+  "Assets/images/clean-front-hachiman.webp": {
+    "bytes": 432060,
+    "sha256": "f6f8bfaa88bef59cb6d766a601d140b1d0bc632844d324b6a8924490f5573f9b"
+  },
+  "Assets/images/clean-front-haetae.webp": {
+    "bytes": 458642,
+    "sha256": "6547169f0d8104cc46c2db913c855bb61bd1e01a41dbbbfe0ad6722e19cd715b"
+  },
+  "Assets/images/clean-front-hanuman.webp": {
+    "bytes": 406304,
+    "sha256": "7c27e0555c906afe2005f15d927847424ffd500165a401c02409864379dae25d"
+  },
+  "Assets/images/clean-front-hotei.webp": {
+    "bytes": 337544,
+    "sha256": "d4fa778b3516a852cb275dedffa2d1a1ed49825e6ec14d47432d799705c0a749"
+  },
+  "Assets/images/clean-front-hyeonmu.webp": {
+    "bytes": 470448,
+    "sha256": "f26de2d23c4d7703ebfee544b86ccad7a62de405c9b146d4e70169ccb6b74394"
+  },
+  "Assets/images/clean-front-jujak.webp": {
+    "bytes": 482194,
+    "sha256": "80974d4c9fa4acfa1558449234378c202153cb5be0ea04786c8d9d5515defe25"
+  },
+  "Assets/images/clean-front-krating.webp": {
+    "bytes": 468844,
+    "sha256": "5ef8d906b860050daa9f82a9842a73d11fe25679697b08ec9f8393073658190a"
+  },
+  "Assets/images/clean-front-malingee.webp": {
+    "bytes": 236358,
+    "sha256": "efbffb67b3bd45874c912e888fc88e395e1046df8a9ac072ce2adfc1c8be3fd6"
+  },
+  "Assets/images/clean-front-mictlantecuhtli.webp": {
+    "bytes": 449788,
+    "sha256": "330087cd49b16e993cc7754b0b286730b2927e6daf32e21c2ed3988cabc41b0a"
+  },
+  "Assets/images/clean-front-ogun.webp": {
+    "bytes": 412300,
+    "sha256": "6e49f140d7146ffea3b8ea7ba9795309bc772434b14b12c0640e878a25706e61"
+  },
+  "Assets/images/clean-front-payak.webp": {
+    "bytes": 378282,
+    "sha256": "582da0eaccd8b51e6b4eca6629ec2baf975caf55f34ad280818a351904d9f52f"
+  },
+  "Assets/images/clean-front-rahu.webp": {
+    "bytes": 469276,
+    "sha256": "fd512c711141dd3a8d8d52e51e1879a0ac1a9eb63d1f427bbea07945a804439b"
+  },
+  "Assets/images/clean-front-sila.webp": {
+    "bytes": 372598,
+    "sha256": "e1afdc9330bc744bdc2e0bcf11ff4edc08d75fb4be76bd576e535093dd7e8382"
+  },
+  "Assets/images/clean-front-talagan.webp": {
+    "bytes": 557506,
+    "sha256": "4277a71755f155ffaa0bf231e2f141ebbb7b6a6a1adfc017b9df99306d2076fb"
+  },
+  "Assets/images/clean-front-vayu.webp": {
+    "bytes": 606530,
+    "sha256": "f7e28dcaa8eca499cef7a6d6a5eba5ed9bdb6626ab71935f2cfe2852948b1840"
+  },
+  "Assets/images/clean-front-venus.webp": {
+    "bytes": 496510,
+    "sha256": "e928c8f501eeac1e369d61f79b38b2dfac654214cb7872647916cc082ea016a3"
+  },
+  "Assets/images/clean-front-whiro.webp": {
+    "bytes": 470430,
+    "sha256": "8018d8428a950f78cb6e1ce4ba9773a1811520b154afe966b3240fb3b9ffc34a"
+  },
+  "Assets/images/clean-front-yaksha.webp": {
+    "bytes": 592004,
+    "sha256": "7856ad9c9b4e95d4a7bcead640e68b239c5dae19c3c142159bfdc416a50e1a2d"
+  },
+  "Assets/images/front-baekho.webp": {
+    "bytes": 678660,
+    "sha256": "1a33c8b57f1eb02304fcd20f3d0af1b5ac8983a57deb014e5fe4bf3f63e4d718"
+  },
+  "Assets/images/front-chaos.webp": {
+    "bytes": 490902,
+    "sha256": "a7b3e0698e1074af4e46e242515fb86d8752a934da240f762be177f8dd186207"
+  },
+  "Assets/images/front-cheongryong.webp": {
+    "bytes": 691926,
+    "sha256": "f2a5e692b32e862a690f9c32cbde6b4bc296618ec34f14da8860dc9dc8612dc0"
+  },
+  "Assets/images/front-dokkaebi.webp": {
+    "bytes": 625614,
+    "sha256": "b01cd21ba5e5642320020b4eb7da76563346f041f7ae9529738a1356984916fa"
+  },
+  "Assets/images/front-dumangan.webp": {
+    "bytes": 544536,
+    "sha256": "30834bcb346c5ae3752e0c27dbb36cff7ed9eeb60978f61b99e51b1982c5e45b"
+  },
+  "Assets/images/front-erawan.webp": {
+    "bytes": 652462,
+    "sha256": "b6123be827c121df4140824367f20f3f0915b236d0d6734799c59bf4969cc7ff"
+  },
+  "Assets/images/front-falak.webp": {
+    "bytes": 588298,
+    "sha256": "34c3bd1492a8a84f26933c594c22c0a84b6545276457d04bd36e50f891d2c69e"
+  },
+  "Assets/images/front-hachiman.webp": {
+    "bytes": 432060,
+    "sha256": "f6f8bfaa88bef59cb6d766a601d140b1d0bc632844d324b6a8924490f5573f9b"
+  },
+  "Assets/images/front-haetae.webp": {
+    "bytes": 646870,
+    "sha256": "f10c4ab7597b410183477114a122602720bf44ac722823d0078aa158c3118f29"
+  },
+  "Assets/images/front-hanuman.webp": {
+    "bytes": 605980,
+    "sha256": "01700579cfb27d760c22e9080f464b625cc6e7fbfe88f5eb6f651468eb8080cc"
+  },
+  "Assets/images/front-hotei.webp": {
+    "bytes": 574118,
+    "sha256": "02e5d6affeda64d21fe1e3782274a94fcfe3e6012cff6c0d4dcd4ef2b757c586"
+  },
+  "Assets/images/front-hyeonmu.webp": {
+    "bytes": 704404,
+    "sha256": "cde6fabd03cc4791bd0e0906179c29a34c16e4fa72e37f03b2a6f0c0d51608de"
+  },
+  "Assets/images/front-jujak.webp": {
+    "bytes": 742550,
+    "sha256": "2e26711db79c7fc049505ec1e8afd2418b2390ea3e9e23e746c901cf8d3f3126"
+  },
+  "Assets/images/front-krating.webp": {
+    "bytes": 758954,
+    "sha256": "bd10eda0719b9129ac34a9bb9c214d40cc8de9961e2766f9f796d734d07fa0d0"
+  },
+  "Assets/images/front-malingee.webp": {
+    "bytes": 393324,
+    "sha256": "a0f769fca6192a0c3dd54b80d453abe4e0b1b21fc432cf560453afd00b4c6a9c"
+  },
+  "Assets/images/front-mictlantecuhtli.webp": {
+    "bytes": 449788,
+    "sha256": "330087cd49b16e993cc7754b0b286730b2927e6daf32e21c2ed3988cabc41b0a"
+  },
+  "Assets/images/front-ogun.webp": {
+    "bytes": 598286,
+    "sha256": "45e15ff5ea2ac2ca1390abf17159b1b32ae23b25926f536d8e34bc03793232af"
+  },
+  "Assets/images/front-payak.webp": {
+    "bytes": 562446,
+    "sha256": "a923008db3e8eefcb52154244bb4e876bb22b51b970279ba152f91bcb1f7bedd"
+  },
+  "Assets/images/front-rahu.webp": {
+    "bytes": 469276,
+    "sha256": "fd512c711141dd3a8d8d52e51e1879a0ac1a9eb63d1f427bbea07945a804439b"
+  },
+  "Assets/images/front-sila.webp": {
+    "bytes": 370606,
+    "sha256": "54db1b79a739c25b5b3b8cc86bb9b44710849fa148ef4915a5a2d0fcdfa58273"
+  },
+  "Assets/images/front-talagan.webp": {
+    "bytes": 524394,
+    "sha256": "e2a004cfbf718b855b3f31843fbf784f643b7069d83ebef3a5e52133a8d5321d"
+  },
+  "Assets/images/front-vayu.webp": {
+    "bytes": 643590,
+    "sha256": "9d0abb2239e03b3fe5031548d820c729685bea8a517aa0730344dd13f5ac8fbf"
+  },
+  "Assets/images/front-venus.webp": {
+    "bytes": 496510,
+    "sha256": "e928c8f501eeac1e369d61f79b38b2dfac654214cb7872647916cc082ea016a3"
+  },
+  "Assets/images/front-whiro.webp": {
+    "bytes": 470430,
+    "sha256": "8018d8428a950f78cb6e1ce4ba9773a1811520b154afe966b3240fb3b9ffc34a"
+  },
+  "Assets/images/front-yaksha.webp": {
+    "bytes": 629712,
+    "sha256": "e7c50e96d6734ac53a983dd59a7c3bffb33854d5df32d7af8d7157e3cacb6889"
+  },
+  "Assets/images/stage-aussie-bush.webp": {
+    "bytes": 587642,
+    "sha256": "4ecb362e30155403a407bf91ba17284b65e5e107ca514bfa27447c8c3c896178"
+  },
+  "Assets/images/stage-backstage.webp": {
+    "bytes": 276576,
+    "sha256": "4d852242e4975fe79061ac56d5915a4d90d7ac68a2ade3475734c6ded8d443d4"
+  },
+  "Assets/images/stage-bangkok-street.webp": {
+    "bytes": 563770,
+    "sha256": "70d54f4032f4dd7abda121f6462a7765023f1c09823262d41324071aaf38de79"
+  },
+  "Assets/images/stage-blue-mountains.webp": {
+    "bytes": 375614,
+    "sha256": "3a11b05afa1f3b65b9c6e0ad94114720755d9cfe5cafab09b5522849f800b786"
+  },
+  "Assets/images/stage-car-park.webp": {
+    "bytes": 436014,
+    "sha256": "4dce0021a8c8248c74a754d682c90c8eb86dd1ae288d49975a8933b38fc85a62"
+  },
+  "Assets/images/stage-chaos.webp": {
+    "bytes": 387892,
+    "sha256": "4234a3e686339ac6a56cddfe73590b3fb2f89a4b14a5d6f79f8fdd2119e02285"
+  },
+  "Assets/images/stage-coillision.webp": {
+    "bytes": 418574,
+    "sha256": "c048c9b80ff195a7297a8f5a301e76dd38fb2ec7f997fd1947ba9d83d6857373"
+  },
+  "Assets/images/stage-danger-zone.webp": {
+    "bytes": 456724,
+    "sha256": "44c09e4ef5f786f3112ac88644b3be57365bc661c7650bc3c24766b9fdc9e494"
+  },
+  "Assets/images/stage-desert-oasis.webp": {
+    "bytes": 497422,
+    "sha256": "988a6911b0738fae5416fc1acbcd492b549c4a0be823e72ee9c87188951674b2"
+  },
+  "Assets/images/stage-erawan.webp": {
+    "bytes": 525942,
+    "sha256": "d2f2fc88f0e92c726a5ece6ebd9566effd0aa5d0f4dc070495e18cc80452832c"
+  },
+  "Assets/images/stage-falak.webp": {
+    "bytes": 344816,
+    "sha256": "c8624ed34a6d7405362975f714770990034f43532cc03cc0ca3b6686a3427614"
+  },
+  "Assets/images/stage-forest.webp": {
+    "bytes": 436182,
+    "sha256": "f797bc033e6f314585e24124a2e9ff87b1820c57439e7233d52c62b5b30a7fd8"
+  },
+  "Assets/images/stage-future-city.webp": {
+    "bytes": 649730,
+    "sha256": "081476f16ec1d584fd7bf21da65c93971ae9ccf1ae8ff928b244b57649529449"
+  },
+  "Assets/images/stage-glorious-arena.webp": {
+    "bytes": 434922,
+    "sha256": "ffaa2b8d8a5a5a5eef4e092a983a7c93760ecf5c2b92e2a3a376c78914ec8cda"
+  },
+  "Assets/images/stage-glory-clouds.webp": {
+    "bytes": 426656,
+    "sha256": "95e717f2a62957d1543c3bf2d96a152e490e5d65da2bd4e275bf11bc76ebff59"
+  },
+  "Assets/images/stage-hachiman.webp": {
+    "bytes": 412494,
+    "sha256": "2aa389117ef69dafaf9aa892c0d6de784bb8b134d65dc5e2507ad6b192e798d2"
+  },
+  "Assets/images/stage-hanuman.webp": {
+    "bytes": 582280,
+    "sha256": "c19474ef72a304c51317bbe747a1b48d61d15cebdae54a770edf48aa84714f0f"
+  },
+  "Assets/images/stage-heaven.webp": {
+    "bytes": 314648,
+    "sha256": "c9d53a8834bccdfcd95683ab7f9a7a2a7574d5d37ad2bb1dc13f41e3e26711ca"
+  },
+  "Assets/images/stage-hotei.webp": {
+    "bytes": 548940,
+    "sha256": "3fadaf498b70ed0de3a1e3d3bfd472b70a5d30056d56da20d8896e5545c5eac9"
+  },
+  "Assets/images/stage-jujak.webp": {
+    "bytes": 371844,
+    "sha256": "0801378817faa3bc652c58ed0dbdbb0736fe012ecdcf3eb85dcb48b50ee8dfbd"
+  },
+  "Assets/images/stage-krating.webp": {
+    "bytes": 672846,
+    "sha256": "ee67ba2f9bc1a5ae65af4a365787988a12559a5b3ed3878c3e437a926c3a2301"
+  },
+  "Assets/images/stage-locker-room.webp": {
+    "bytes": 324922,
+    "sha256": "f2740e6ca5b1a79e78afdcd09fe5a6c182006382392168e16b8ab2e6b5616205"
+  },
+  "Assets/images/stage-merch.webp": {
+    "bytes": 503278,
+    "sha256": "3b0db29c0f1afcf9db4772ccce6b7a9daeaac86e1aeaa47a9d5c1024051c9987"
+  },
+  "Assets/images/stage-mictlantecuhtli.webp": {
+    "bytes": 369500,
+    "sha256": "71a467eed2974fa548c90c5035ccc958b09ebda0c3ae5e6b3f68868c5db9397a"
+  },
+  "Assets/images/stage-orbit.webp": {
+    "bytes": 237220,
+    "sha256": "de310c70e59b41781afcddc4fdd5b9883d9f05d944bbb7f6e594d1a73431d7cd"
+  },
+  "Assets/images/stage-pendulum.webp": {
+    "bytes": 501958,
+    "sha256": "f389907baa0750f4d27260f7602876160aba7be85b6ee69c237e33bcfb9094c1"
+  },
+  "Assets/images/stage-rahu.webp": {
+    "bytes": 361278,
+    "sha256": "f2d1b6e1235cc76d2da51a9672dbf380904199c60a62a490cc52da07e394bf59"
+  },
+  "Assets/images/stage-seoul-waterside.webp": {
+    "bytes": 420960,
+    "sha256": "b76fc035602e40aca6c7047927b5f6fb15ac8f8a1e4f99b1156b0c6715e75197"
+  },
+  "Assets/images/stage-sila.webp": {
+    "bytes": 694812,
+    "sha256": "1e64af0abec3ad7c0bd8c1cff62eeae6a6aaf28344000e5be266cc20195424af"
+  },
+  "Assets/images/stage-skytrak.webp": {
+    "bytes": 501844,
+    "sha256": "b1bf916bc6412320ea4feb3c1a37f12d37c3abe999fe45b8c091893b1585ca0b"
+  },
+  "Assets/images/stage-space-ship.webp": {
+    "bytes": 397294,
+    "sha256": "d46ff30fafec1edae72a9ab4fea107fa2ea5f0c68123bc7da0d83a75988fc46d"
+  },
+  "Assets/images/stage-talagan.webp": {
+    "bytes": 439308,
+    "sha256": "75d6ea84418bd4e0d561973a82e16d17db8f025b163e1bd710b96e0a32c9e31a"
+  },
+  "Assets/images/stage-temple.webp": {
+    "bytes": 579402,
+    "sha256": "076ca3d5a76a3d05a609e0456d9aeeaf99fe2d386a0a8dbddc98255df669fdad"
+  },
+  "Assets/images/stage-thai-countryside.webp": {
+    "bytes": 491564,
+    "sha256": "b4b74a5b32f9916c06766b89ada42ec0f502f2f9a0c537464cab9493a49f5473"
+  },
+  "Assets/images/stage-the-wall.webp": {
+    "bytes": 446420,
+    "sha256": "4fda3e64b6bc90a8c589235041568815682eba4601624ecac2cce28c834810f6"
+  },
+  "Assets/images/stage-tunnel.webp": {
+    "bytes": 483644,
+    "sha256": "ea4c2c34b7cd986da4a1d6d394294527cb1fed21dc495b3423ed65d240a9aadc"
+  },
+  "Assets/images/stage-vayu.webp": {
+    "bytes": 604940,
+    "sha256": "6f39f856dbcdb57ad6ec001863046c3fffbc1435401b6967b7162835e7f369e5"
+  },
+  "Assets/images/stage-venus.webp": {
+    "bytes": 438018,
+    "sha256": "5fec8774298c632c6b366ab56d070885d8b7aa92fc0653f2d9d60c4f82018587"
+  },
+  "Assets/images/stage-whiro.webp": {
+    "bytes": 343834,
+    "sha256": "f25c0b1114fc8ed7930803fa92c2be1fda4c4d28f19979e0b78b4fdcba282de1"
+  },
+  "Assets/images/stage-yaksha.webp": {
+    "bytes": 703500,
+    "sha256": "6a2e144fbbcd21e454eec346fe274c4b9571b9b972b8618afe00a7cc8ff45cc4"
+  },
+  "Assets/images/back-ogun.webp": {
+    "bytes": 411816,
+    "sha256": "7254d46a8e57b3714c9715d5617a88887e96402fdcbeb32f86fcd89095af2628"
+  },
+  "Assets/images/back-haetae.webp": {
+    "bytes": 303182,
+    "sha256": "c3e1bda87d1c9b6137f29c60f7dfa1f54f3c5edf8ba109dfc7255158a578bb78"
+  },
+  "Assets/images/back-venus.webp": {
+    "bytes": 450712,
+    "sha256": "0bc5e63ef50a7766c357b47be526e53abdf46e06e128513f101100fb23dbd520"
+  },
+  "Assets/images/sprite-sport-pilot-baekho.webp": {
+    "bytes": 274212,
+    "sha256": "6bd77b51cc737803deb77f67be0ede142a6d0a30e8d6583fb88f47a598719116"
+  },
+  "Assets/images/sprite-special-pilot-baekho.webp": {
+    "bytes": 656056,
+    "sha256": "fc9f032c10ff1105c8d792cc0021f555769d4ae381f7cb3decf9bc7ec67e6d66"
+  },
+  "Assets/images/sprite-armour-pilot-baekho.webp": {
+    "bytes": 340872,
+    "sha256": "69de91e622366ebe0f2ddcac33bc3394337b0c3dfe9095a170d40c72b9f9f126"
+  },
+  "Assets/images/sprite-armour-special-pilot-baekho.webp": {
+    "bytes": 753924,
+    "sha256": "69349329b0cff391ff35538e48690c26b7205fbc7d34f02d1630fc6eeff3495d"
+  },
+  "Assets/images/sprite-sport-pilot-chaos.webp": {
+    "bytes": 304020,
+    "sha256": "b6ca85903750976419008397f0c28014b16e8207e54e299c334abb52eab385fd"
+  },
+  "Assets/images/sprite-special-pilot-chaos.webp": {
+    "bytes": 574602,
+    "sha256": "59726c9615b2ee6a10c8583c51ec86ef35cf67ec215574adde15632a723ea69d"
+  },
+  "Assets/images/sprite-armour-pilot-chaos.webp": {
+    "bytes": 322064,
+    "sha256": "716f1a2e98d0084548d5c289e986ef01383efa2bd7e69f287732e0f9cec64a7d"
+  },
+  "Assets/images/sprite-armour-special-pilot-chaos.webp": {
+    "bytes": 758430,
+    "sha256": "4a326872a09a54ff3f4ae245bdc12499c8e14e5bdd50b216193eee8404fc0a92"
+  },
+  "Assets/images/sprite-sport-pilot-cheongryong.webp": {
+    "bytes": 280808,
+    "sha256": "93633dff15f44569d36ea9e5dd4ee56d36e8b7ff8af496e309bd89c0a117396f"
+  },
+  "Assets/images/sprite-special-pilot-cheongryong.webp": {
+    "bytes": 635022,
+    "sha256": "52a1b74065b49d69096ef2624745af939d2aa921902c663121fd3d9e8215e3c9"
+  },
+  "Assets/images/sprite-armour-pilot-cheongryong.webp": {
+    "bytes": 360058,
+    "sha256": "2a0270a9daafab6ffc8cebbec1adb72c5cdb5b11ccf341c9fec1d22d8edddc4d"
+  },
+  "Assets/images/sprite-armour-special-pilot-cheongryong.webp": {
+    "bytes": 753370,
+    "sha256": "4284ec91d0c95f620433257bae71c3437470f20c002828e9518d23ef37f59ae5"
+  },
+  "Assets/images/sprite-sport-pilot-dokkaebi.webp": {
+    "bytes": 277380,
+    "sha256": "19c6fc77275e2d29b891bd3838c7820e3c4c7df0806d65f7c43431ea8dadb082"
+  },
+  "Assets/images/sprite-special-pilot-dokkaebi.webp": {
+    "bytes": 614564,
+    "sha256": "e734a11bfe059d300b15632b4213ddf72ef80bb37d6cd2be5b88f757e3ca3abd"
+  },
+  "Assets/images/sprite-armour-pilot-dokkaebi.webp": {
+    "bytes": 374602,
+    "sha256": "96ee720952ea3bc63b538a059af1368b215d34a4d352ee8891060a0713b82912"
+  },
+  "Assets/images/sprite-armour-special-pilot-dokkaebi.webp": {
+    "bytes": 733964,
+    "sha256": "ace2c67c07233d52c29a3327cf62c456b40148e689b97f2d7429ffc1e77196ed"
+  },
+  "Assets/images/sprite-sport-pilot-dumangan.webp": {
+    "bytes": 265528,
+    "sha256": "cec392048d040ff40bf7efeee1de366d646bde64348a6137116ab30ab78bc245"
+  },
+  "Assets/images/sprite-special-pilot-dumangan.webp": {
+    "bytes": 543420,
+    "sha256": "102e2edd099024cd00e09fd6364441dc457db951322c6d035269c4a1f7e946bc"
+  },
+  "Assets/images/sprite-armour-pilot-dumangan.webp": {
+    "bytes": 404674,
+    "sha256": "99cc5002dd3d1635d88de7e2d04b356e1bc49246b35d5f8eac5fe83a1333a5ff"
+  },
+  "Assets/images/sprite-armour-special-pilot-dumangan.webp": {
+    "bytes": 728104,
+    "sha256": "8ee28e887a764aea9461ec7e3d080f82e71c09fe5aa253a39520398803e6e3a7"
+  },
+  "Assets/images/sprite-sport-pilot-erawan.webp": {
+    "bytes": 313040,
+    "sha256": "176b714f2c40d9d140811f4b0fdd588e98ede4db3a7c1c46f2c15f1c0c620fc1"
+  },
+  "Assets/images/sprite-special-pilot-erawan.webp": {
+    "bytes": 701218,
+    "sha256": "fea35a8846885b1a10a4bfefe1631e05362b55c5f3378d8f3e105ee5bd30d335"
+  },
+  "Assets/images/sprite-armour-pilot-erawan.webp": {
+    "bytes": 314046,
+    "sha256": "05383da0eafc7c22f046ed5949ab3454e3bf4da5c9d80cab2951d4e98fe468b1"
+  },
+  "Assets/images/sprite-armour-special-pilot-erawan.webp": {
+    "bytes": 701428,
+    "sha256": "4aa42c546dcc8a114196d3585d926a1728b95a3f3b0cb5a1904454404dc0ddd9"
+  },
+  "Assets/images/sprite-sport-pilot-hachiman.webp": {
+    "bytes": 321474,
+    "sha256": "72bdb2f41aa4602efcad691f7e36c0319d94275e08bf7ce1211e3a1fa1b58d22"
+  },
+  "Assets/images/sprite-special-pilot-hachiman.webp": {
+    "bytes": 654052,
+    "sha256": "0b8af2da0354eb0b7ee95f34f7ecaa71d4e186bb26a697050738b79dabdf704a"
+  },
+  "Assets/images/sprite-armour-pilot-hachiman.webp": {
+    "bytes": 409962,
+    "sha256": "9e63f69552f7c800d75ea0f979e6f1291c69156d41d7b8e6522324d6890c4650"
+  },
+  "Assets/images/sprite-armour-special-pilot-hachiman.webp": {
+    "bytes": 720692,
+    "sha256": "1e7eb4e363575d434a3058738b489636ed69405ffbb3322074512f0f7e37955f"
+  },
+  "Assets/images/sprite-sport-pilot-haetae.webp": {
+    "bytes": 285966,
+    "sha256": "efdd5fa44077adfaf4ccb5a579d99e6974c1dbb327df75294b1bb49e85734730"
+  },
+  "Assets/images/sprite-special-pilot-haetae.webp": {
+    "bytes": 529284,
+    "sha256": "670b3d73cbad73528a3356f42d60757ff137530833cfadd43efe6f5b4b2878fb"
+  },
+  "Assets/images/sprite-armour-pilot-haetae.webp": {
+    "bytes": 375184,
+    "sha256": "ecf92c530fbff3eda1208c4d4f49389a8546d709cd1aa5bba203a7ece8aa298d"
+  },
+  "Assets/images/sprite-armour-special-pilot-haetae.webp": {
+    "bytes": 685506,
+    "sha256": "d28f9c9b6a27f42febf2924a868362333e445b703da9d26c32f85b361393fc0e"
+  },
+  "Assets/images/sprite-sport-pilot-hanuman.webp": {
+    "bytes": 311724,
+    "sha256": "dbdd691a8fe4a03bce27d7c847a7e389ff562c8a2d99588c25ba7d28ca36a23a"
+  },
+  "Assets/images/sprite-special-pilot-hanuman.webp": {
+    "bytes": 620836,
+    "sha256": "6320aeff9a19f9a6a38af912896ca7fdca722ed2d713203ce1b10619fdda5c14"
+  },
+  "Assets/images/sprite-armour-pilot-hanuman.webp": {
+    "bytes": 392370,
+    "sha256": "230eb1535c3c381ecc27c434f6cc37e0808c8fa65aba30e5b2c9c0974d721c08"
+  },
+  "Assets/images/sprite-armour-special-pilot-hanuman.webp": {
+    "bytes": 652830,
+    "sha256": "42e2834c9b70953a2351f63d108f55f13a9c50dd0ee4e55e8f3a3fab3b470959"
+  },
+  "Assets/images/sprite-sport-pilot-hotei.webp": {
+    "bytes": 326450,
+    "sha256": "a3a2a07c54a94dc4e0d1b107e63d947a1803c81a59b09f163c127839b4ddd891"
+  },
+  "Assets/images/sprite-special-pilot-hotei.webp": {
+    "bytes": 604856,
+    "sha256": "64b111a469e5b7408063f881b999fa4f26f860a3b5169140f6624032997fccae"
+  },
+  "Assets/images/sprite-armour-pilot-hotei.webp": {
+    "bytes": 411502,
+    "sha256": "3a88d0f6f998146e2d3f427c215d75bcc72d43fda478880d3231413898ab34be"
+  },
+  "Assets/images/sprite-armour-special-pilot-hotei.webp": {
+    "bytes": 722820,
+    "sha256": "8339e21e261723937fddf95db47e2b05216d5a2c45f5240f0f37ce2af252cbc5"
+  },
+  "Assets/images/sprite-sport-pilot-hyeonmu.webp": {
+    "bytes": 296452,
+    "sha256": "ee5e1b06beb53f88b59dfbaaece6cf78417442a372ef6a489faab53d117e7e4e"
+  },
+  "Assets/images/sprite-special-pilot-hyeonmu.webp": {
+    "bytes": 616886,
+    "sha256": "771f565f1c0f3bf952c67dea1835c681c454bc944533ccbb241e2a1230493776"
+  },
+  "Assets/images/sprite-armour-pilot-hyeonmu.webp": {
+    "bytes": 336434,
+    "sha256": "a5214a4a816747640ce3526b34abf68f3bfd136244d92264cf8a9130c5a36c7c"
+  },
+  "Assets/images/sprite-armour-special-pilot-hyeonmu.webp": {
+    "bytes": 695526,
+    "sha256": "89d90fee301a1cb84a460688d6324d56fc6f0addb0925325053a6ee4e30ab74c"
+  },
+  "Assets/images/sprite-sport-pilot-jujak.webp": {
+    "bytes": 294552,
+    "sha256": "d3e570066833a9f16e5db21eec50def0e06858266a96aeee75d07c5fd2163972"
+  },
+  "Assets/images/sprite-special-pilot-jujak.webp": {
+    "bytes": 627816,
+    "sha256": "e774ab581f56c490a2a8f64c912d42247760927cbda59815e3e9ff922dbd90ec"
+  },
+  "Assets/images/sprite-armour-pilot-jujak.webp": {
+    "bytes": 345698,
+    "sha256": "fa6ad5a09f57a326fb48b3e7e2dba4bf0bae2152aaae3f18d484436cd0e44a6d"
+  },
+  "Assets/images/sprite-armour-special-pilot-jujak.webp": {
+    "bytes": 759068,
+    "sha256": "e0198b3e2a2392dc1966495086d77dfbcb3134c6b5b5251161764bf0aef8832e"
+  },
+  "Assets/images/sprite-sport-pilot-krating.webp": {
+    "bytes": 322298,
+    "sha256": "2be68e34736b62d682572c5c394f9c3a362cfd4c6582eff25a84425fef0c5c36"
+  },
+  "Assets/images/sprite-special-pilot-krating.webp": {
+    "bytes": 653560,
+    "sha256": "36d5bdb22488d7265d1d7201ffef045a4d4eec8b98abc7581cbe363e5490edc3"
+  },
+  "Assets/images/sprite-armour-pilot-krating.webp": {
+    "bytes": 318606,
+    "sha256": "8dc16060dd54812fc15f2ec6546589c643d9e3ff054aa9ebb612c69c69ed5555"
+  },
+  "Assets/images/sprite-armour-special-pilot-krating.webp": {
+    "bytes": 723526,
+    "sha256": "2326d0371767b6dd061b9575b6232964b5ecf45546ef55c27662084a22cfe883"
+  },
+  "Assets/images/sprite-sport-pilot-malingee.webp": {
+    "bytes": 280346,
+    "sha256": "eecc66b0b1969c7c2aa7e5ce012640365a7d27d46922eb0160be0383353bd3f7"
+  },
+  "Assets/images/sprite-special-pilot-malingee.webp": {
+    "bytes": 482166,
+    "sha256": "03d493c82297b9772fc81a649cf87bad93d266a375a4b96b6f6854ee6da3d459"
+  },
+  "Assets/images/sprite-armour-pilot-malingee.webp": {
+    "bytes": 353248,
+    "sha256": "fa6b5ddf502d539262d5192c13969c96891cd364bb67c1d24727173dcc43ae57"
+  },
+  "Assets/images/sprite-armour-special-pilot-malingee.webp": {
+    "bytes": 719530,
+    "sha256": "c6235bb757739b39fee2b8983376af682b27a2249f365822f874c201c16dc094"
+  },
+  "Assets/images/sprite-sport-pilot-ogun.webp": {
+    "bytes": 277688,
+    "sha256": "e9fbcf423575a7f4abb6e916ed14b248a1438c08f1db8c30cc33369530630d80"
+  },
+  "Assets/images/sprite-special-pilot-ogun.webp": {
+    "bytes": 529350,
+    "sha256": "5f79bd8ed9acd6c3040ca62dc508ad144e77040355b14a5559a0eb75d50f720e"
+  },
+  "Assets/images/sprite-armour-pilot-ogun.webp": {
+    "bytes": 408208,
+    "sha256": "5aab05d9c05bf96eeee4181ed63c449b69f60f38bc6eaf7a8a01462e99cf6268"
+  },
+  "Assets/images/sprite-armour-special-pilot-ogun.webp": {
+    "bytes": 667368,
+    "sha256": "9c764edeb5c73e7d6b886650dc73b816426d7fc3fbf9461963c737d7e0311d7d"
+  },
+  "Assets/images/sprite-sport-pilot-payak.webp": {
+    "bytes": 286862,
+    "sha256": "dd7969d1789cd78d02f89f73f976ad6e6a028201cecdc71aaec63031767ea531"
+  },
+  "Assets/images/sprite-special-pilot-payak.webp": {
+    "bytes": 531416,
+    "sha256": "f686efc5848b8e77c38dc288b0277c9784c6a12b8308d133a1cd751112db9455"
+  },
+  "Assets/images/sprite-armour-pilot-payak.webp": {
+    "bytes": 298258,
+    "sha256": "396184222f64560fe9c2a87c2d8eb4199ed4dfce57167f987e8c4404190e4dc3"
+  },
+  "Assets/images/sprite-armour-special-pilot-payak.webp": {
+    "bytes": 642434,
+    "sha256": "50ad2ee8da45d96984ab7ec8da5b2af63df0a1d60992ec5940885cfeda2ac3de"
+  },
+  "Assets/images/sprite-sport-pilot-sila.webp": {
+    "bytes": 276066,
+    "sha256": "262dff8fee827272bc74f1c0a6efe5d79576a3a9dc972bc25feabc4055019537"
+  },
+  "Assets/images/sprite-special-pilot-sila.webp": {
+    "bytes": 493154,
+    "sha256": "52b555bb4bfca639f9843e9b08642fb447650fb6b3209c8e09d9d88d38e7120f"
+  },
+  "Assets/images/sprite-armour-pilot-sila.webp": {
+    "bytes": 341700,
+    "sha256": "57012c1f78e4f1768162b4e4df7c0f44049ed716c36ebed6f67749336523a495"
+  },
+  "Assets/images/sprite-armour-special-pilot-sila.webp": {
+    "bytes": 571980,
+    "sha256": "cade320ff639280811f32a262e0ef3c8430be00e895fbae2d6153348ce77179f"
+  },
+  "Assets/images/sprite-sport-pilot-talagan.webp": {
+    "bytes": 271850,
+    "sha256": "9c518fd3c5eb32f1fbb94241cdf4ad66e1c4d9f96465abd524a1442e237c174c"
+  },
+  "Assets/images/sprite-special-pilot-talagan.webp": {
+    "bytes": 680408,
+    "sha256": "e26a8265c0cff54c105ec28bc8c535a11e1ba4caa02d163c239e7a5fbc6dc98b"
+  },
+  "Assets/images/sprite-armour-pilot-talagan.webp": {
+    "bytes": 393180,
+    "sha256": "8187ebef5269270329db63c7f870ffa221c5679bb90295b3932481fd5e584519"
+  },
+  "Assets/images/sprite-armour-special-pilot-talagan.webp": {
+    "bytes": 754502,
+    "sha256": "74068447a9d01e5b001d49cf63f4d0d17ee15c59b8db6fae041f5940cde4c373"
+  },
+  "Assets/images/sprite-sport-pilot-vayu.webp": {
+    "bytes": 305992,
+    "sha256": "e851ea949c78366cfa19186a3dfb3b2c589d21234518f851e433ee9806492863"
+  },
+  "Assets/images/sprite-special-pilot-vayu.webp": {
+    "bytes": 677118,
+    "sha256": "fd585cb474f7a9ed693cecdfab25dac25a0c08f6294a3616913e2613a06f394e"
+  },
+  "Assets/images/sprite-armour-pilot-vayu.webp": {
+    "bytes": 453760,
+    "sha256": "b7153c63fb15bf2ab1f1ae03c2524592dd7fd17abe7bdb84e7d7e60d00e583db"
+  },
+  "Assets/images/sprite-armour-special-pilot-vayu.webp": {
+    "bytes": 784430,
+    "sha256": "176e150cca96495611d86c2424676c6d66ce046832fe1d4ec9be507fed3d185b"
+  },
+  "Assets/images/sprite-sport-pilot-venus.webp": {
+    "bytes": 247030,
+    "sha256": "c854149d412a7ca6423e03dd7ecf633470e48499824ecacaff0cd3a5b8c1c400"
+  },
+  "Assets/images/sprite-special-pilot-venus.webp": {
+    "bytes": 502140,
+    "sha256": "d201de1e59989044fb4721fd8fb8fd75754e2fd42b825874faf263e0bd275d90"
+  },
+  "Assets/images/sprite-sport-result-pilot-venus.webp": {
+    "bytes": 225940,
+    "sha256": "2e00e4813ee5d340972d7b027954a94e7a895b79db8bfb99bd05e9d3484988ef"
+  },
+  "Assets/images/sprite-armour-pilot-venus.webp": {
+    "bytes": 367134,
+    "sha256": "28a80cc402330351190579c93344f56c4df083f433bf69edc37bae095bbc8964"
+  },
+  "Assets/images/sprite-armour-special-pilot-venus.webp": {
+    "bytes": 753596,
+    "sha256": "82b825f9f5244803ceed78ff716f2751d0c2a42cfb86e2198a0f3a59f276329f"
+  },
+  "Assets/images/sprite-armour-result-pilot-venus.webp": {
+    "bytes": 316560,
+    "sha256": "881d51ae0e3ea88f6c9145a1b283a89e15262a93c7a80611e356b8158c82fe8f"
+  },
+  "Assets/images/sprite-sport-pilot-yaksha.webp": {
+    "bytes": 337036,
+    "sha256": "5367823b3cc2ab4fd22d8bf208a3bd28b6adfd910cd49262f57ae5aa20dbb936"
+  },
+  "Assets/images/sprite-special-pilot-yaksha.webp": {
+    "bytes": 693582,
+    "sha256": "f8a8c6d904a538319a463a9f0b9b2c2432c10aa0bea8a5b70b9d17f541077f37"
+  },
+  "Assets/images/sprite-armour-pilot-yaksha.webp": {
+    "bytes": 330166,
+    "sha256": "03048f68544c164a5d9b592f4de75337f1a0f1ce5a73bd383652298f9b44d0bb"
+  },
+  "Assets/images/sprite-armour-special-pilot-yaksha.webp": {
+    "bytes": 806686,
+    "sha256": "17050edd4bc2edbaa1c7bc08091fb8f55d3921fe4163204630cbe760b2afcab1"
+  },
+  "Assets/images/sprite-sport-pilot-whiro.webp": {
+    "bytes": 341638,
+    "sha256": "10dfcd37ffc6bab600d7c464580971f4d547b6662a1d46636d6a0ebc01a3362b"
+  },
+  "Assets/images/sprite-special-pilot-whiro.webp": {
+    "bytes": 787290,
+    "sha256": "718ffdc817fcdc0d73b78b33b34ef9fd35feffb4ff3f74ccbedd99b350aaa23c"
+  },
+  "Assets/images/sprite-armour-pilot-whiro.webp": {
+    "bytes": 396084,
+    "sha256": "b137646d5bd36d704133bf0baaa69d90d479e852ead6018654eeb871fa73df66"
+  },
+  "Assets/images/sprite-armour-special-pilot-whiro.webp": {
+    "bytes": 834470,
+    "sha256": "13d5ae2214134ac932e357c00ae47b2f5c437e1028acb4ac56d00caf26cca213"
+  },
+  "Assets/images/sprite-sport-pilot-rahu.webp": {
+    "bytes": 321856,
+    "sha256": "11b3340e3c0671b764fc56eabe3c1cb5beaf19a9d0468367a707ac290980b982"
+  },
+  "Assets/images/sprite-special-pilot-rahu.webp": {
+    "bytes": 702454,
+    "sha256": "7ac6ca3bd9da6b8cc24d7676ce1a65600f813a1cc22eec7df4ba306406c5a08f"
+  },
+  "Assets/images/sprite-armour-pilot-rahu.webp": {
+    "bytes": 386302,
+    "sha256": "fa7dc6886438a735b8ae1e65446efd96b4ca0471490f008d7ea1fec27d89a32d"
+  },
+  "Assets/images/sprite-armour-special-pilot-rahu.webp": {
+    "bytes": 726930,
+    "sha256": "9ae6c4d26948b19a82d138abe4a52c4765b6248409365fe7979694b2a58e7b6b"
+  },
+  "Assets/images/sprite-sport-pilot-falak.webp": {
+    "bytes": 304718,
+    "sha256": "c6849a03fa9eb9e04b72f56610f48b4ac8dd395820db043b7ee639abbfc0c1e2"
+  },
+  "Assets/images/sprite-special-pilot-falak.webp": {
+    "bytes": 681794,
+    "sha256": "6a88592cab70b79337b37fa1f731a0f2b2458c37115b3a1021b3cfab0092d02d"
+  },
+  "Assets/images/sprite-armour-pilot-falak.webp": {
+    "bytes": 433748,
+    "sha256": "1f3919c920bcbd694ab91baf716e2f899fc831ac38e8a3b14b05304b4306d60e"
+  },
+  "Assets/images/sprite-armour-special-pilot-falak.webp": {
+    "bytes": 884154,
+    "sha256": "91776783b124b305167602dea7c7806804ddc850e1d6be552c4439b0aa240787"
+  },
+  "Assets/images/sprite-sport-pilot-mictlantecuhtli.webp": {
+    "bytes": 355534,
+    "sha256": "7ccc2a8674ddf75deaa325d6ac5255b10fe6fa2cf3e6ed56ce13138d3c6c6e4d"
+  },
+  "Assets/images/sprite-special-pilot-mictlantecuhtli.webp": {
+    "bytes": 647178,
+    "sha256": "e8d40dff388e75c462190ee6379024ca487f486dc7a6b2cae78bc47b908c563e"
+  },
+  "Assets/images/sprite-armour-pilot-mictlantecuhtli.webp": {
+    "bytes": 456114,
+    "sha256": "2878d0fac554cc21ca2c64454ecd8ac0d4f8a34fe574125e15cb7f2b00bcca52"
+  },
+  "Assets/images/sprite-armour-special-pilot-mictlantecuhtli.webp": {
+    "bytes": 753308,
+    "sha256": "95cf367a46fa16d344e7420a7396827efc1366b0835dead280fbd17e13bc2579"
+  },
+  "Assets/images/sprite-sport-fluid-loco-malingee.webp": {
+    "bytes": 252792,
+    "sha256": "672e496d8e6854667983391891b8e7da44e5355c221beaad58482ee85af68881"
+  },
+  "Assets/images/sprite-armour-fluid-loco-malingee.webp": {
+    "bytes": 339282,
+    "sha256": "4ca4a236cb4f31fb1fa861c87385f73f1713d32323cca0457b1fac32db671693"
+  },
+  "Assets/images/sprite-sport-fluid-action-malingee.webp": {
+    "bytes": 296032,
+    "sha256": "d551f894b4aa565ef69ad111265e38583e7914e88b3d427d31bd7e670696fbc1"
+  },
+  "Assets/images/sprite-armour-fluid-action-malingee.webp": {
+    "bytes": 360242,
+    "sha256": "3d34c2d2be88f9456550450cf2e27b6eb83af994151154133b1479025060cd25"
+  },
+  "Assets/images/sprite-sport-fluid-loco-dumangan.webp": {
+    "bytes": 237994,
+    "sha256": "aefcd3f38ffc998d61710d79d437966f1f8718774c3bf220ed0e159f8c78196e"
+  },
+  "Assets/images/sprite-armour-fluid-loco-dumangan.webp": {
+    "bytes": 370076,
+    "sha256": "d94e15b58e8f664210505d563fd180d6fa731211b85f369f33ec60c8b4c392ba"
+  },
+  "Assets/images/sprite-sport-fluid-loco-yaksha.webp": {
+    "bytes": 312960,
+    "sha256": "b1e8cc9697d9655d6459a1197ad44d23366f927ba7a1d1af91185d98d67577ac"
+  },
+  "Assets/images/sprite-armour-fluid-loco-yaksha.webp": {
+    "bytes": 305504,
+    "sha256": "d8a1c061639bc8369d9c414cc3ee7a2a894c77b19933c26d71d7045b15bfb753"
+  },
+  "Assets/images/sprite-armour-fluid-loco-payak.webp": {
+    "bytes": 286624,
+    "sha256": "b14b27cfb3094fd93aa347fb72e316727c18d7a48c8f66d57deecf297870cb88"
+  },
+  "Assets/images/sprite-sport-fluid-result-malingee.webp": {
+    "bytes": 251344,
+    "sha256": "1e05e1864448b7eeac3041795cd6f798f9e786dd38b0696f0a77f1dcd8401f7a"
+  },
+  "Assets/images/sprite-armour-fluid-result-malingee.webp": {
+    "bytes": 323804,
+    "sha256": "5f50a92fe39e3f195a760037d236980c2aa5f95e823f11457cb63606e0bca1c1"
+  },
+  "Assets/images/sprite-armour-motion-loco-chaos.webp": {
+    "bytes": 200426,
+    "sha256": "f00be7fae02885ab38e51e38a4e226591df1d35809b3a26d80baa3551d43d769"
+  },
+  "Assets/images/sprite-armour-motion-loco-baekho.webp": {
+    "bytes": 236296,
+    "sha256": "4ee52e36170be0cc16dec6ebcbcd5ba332b39d8a4c7661dd5382ae1c101163d6"
+  },
+  "Assets/images/sprite-sport-motion-loco-baekho.webp": {
+    "bytes": 180926,
+    "sha256": "be8c69d63e0f46eaf205ed2890f24267b83a5ace8a5fe60427b84ab841482362"
+  },
+  "Assets/images/sprite-sport-motion-loco-dokkaebi.webp": {
+    "bytes": 192238,
+    "sha256": "31a4b14d6fde6aeda133368c9b729008ab75f91a1fe0fbe8dae901984c115ec2"
+  },
+  "Assets/images/sprite-sport-motion-loco-chaos.webp": {
+    "bytes": 189596,
+    "sha256": "84288340db9ccf422f57ff4486e7680139422d9cf03025f0c44c949613e2141d"
+  },
+  "Assets/images/sprite-sport-motion-loco-cheongryong.webp": {
+    "bytes": 200960,
+    "sha256": "a679fbb5665e3d9f74002f7ed9563c1b791c6e3d64e9019548d246aba37f3e85"
+  },
+  "Assets/images/sprite-armour-motion-loco-cheongryong.webp": {
+    "bytes": 225176,
+    "sha256": "4d9410ca0dad3abd009f4d339d6ee6489632349e7adfbee3fad79bc93105f47e"
+  },
+  "Assets/images/sprite-sport-motion-loco-erawan.webp": {
+    "bytes": 211072,
+    "sha256": "21929ae9d7d649919b3dee5913e1d1a604280154e8268dce1db7b57aa4ebb760"
+  },
+  "Assets/images/sprite-armour-motion-loco-dokkaebi.webp": {
+    "bytes": 239980,
+    "sha256": "fa04ead8b99faa0f3983a4d5df0ceb5d2022a93b31ec8b4b6404025755e91145"
+  },
+  "Assets/images/sprite-armour-motion-loco-erawan.webp": {
+    "bytes": 178974,
+    "sha256": "da79f7f548494e71631848ad7e54960d98f0950f17f2a513568000ff4ec2d2b4"
+  },
+  "Assets/images/sprite-sport-motion-loco-hachiman.webp": {
+    "bytes": 216330,
+    "sha256": "b029914e5b81c408b4fd11bb23a75dde1b7ca7ec227aa3c11761d0fcd9f5101b"
+  },
+  "Assets/images/sprite-armour-motion-loco-haetae.webp": {
+    "bytes": 268216,
+    "sha256": "381a7effd72702e0d41aec46cb9f1922f62edf36e80ca8d3088fe205625f7ffd"
+  },
+  "Assets/images/sprite-sport-motion-loco-haetae.webp": {
+    "bytes": 209776,
+    "sha256": "26959809d7f076ee86900fa009632758019fe64c21d98bc6eb70a733802adf21"
+  },
+  "Assets/images/sprite-armour-motion-loco-hachiman.webp": {
+    "bytes": 259186,
+    "sha256": "9efd8aa0dd172360d40d5851ad03a21ac04573849e507e745be0fa2b368fe69d"
+  },
+  "Assets/images/sprite-armour-motion-loco-hanuman.webp": {
+    "bytes": 288356,
+    "sha256": "e7cadd4bfa55b90cc9bdffd68b4e6fa80382dcb71c97bed426c67d8376e63614"
+  },
+  "Assets/images/sprite-armour-motion-loco-hotei.webp": {
+    "bytes": 265476,
+    "sha256": "c07f755d578a8c1538368c8c43cdfe9c979fd816ae37667e3cb5b414e2a41176"
+  },
+  "Assets/images/sprite-sport-motion-loco-hanuman.webp": {
+    "bytes": 237406,
+    "sha256": "2c95b0b7e9f70f3e79aa30a16106b9e203e479877be6495d474892cfb244d052"
+  },
+  "Assets/images/sprite-sport-motion-loco-hotei.webp": {
+    "bytes": 196338,
+    "sha256": "4b9157b6172ac200e5e5d032bca3f9c0f13943bf0dad425935944e6f1e8511bf"
+  },
+  "Assets/images/sprite-sport-motion-loco-hyeonmu.webp": {
+    "bytes": 200052,
+    "sha256": "1121f4b2a4b3bd285c4f719ec2ae2aa3e83932de0637a2c7878ec6271242d01a"
+  },
+  "Assets/images/sprite-armour-motion-loco-hyeonmu.webp": {
+    "bytes": 236204,
+    "sha256": "050a92fd6d7f69e1bcc3ebe849a59540719e6c92ac2bd1e6f9b92abf7623da86"
+  },
+  "Assets/images/sprite-sport-motion-loco-jujak.webp": {
+    "bytes": 197478,
+    "sha256": "f40671a852cba34d1c57e4d47f9f03e1f6ebe5e7241c2d98340b6a56ebd5a3e6"
+  },
+  "Assets/images/sprite-armour-motion-loco-krating.webp": {
+    "bytes": 186528,
+    "sha256": "43d495a13c287efb1396dc1dcb27580c21224ddc18fbd68a6d5bd49decc813fa"
+  },
+  "Assets/images/sprite-sport-motion-loco-krating.webp": {
+    "bytes": 223322,
+    "sha256": "fa172c503d95e8318e0514fcb40e5c6e56aecc11b7e4474a43790b2c0bc7e69d"
+  },
+  "Assets/images/sprite-armour-motion-loco-jujak.webp": {
+    "bytes": 225924,
+    "sha256": "917f44a4e7f757c92e883196510d381896080b10e05d76ee93f2e8502e3b3ef2"
+  },
+  "Assets/images/sprite-armour-motion-loco-ogun.webp": {
+    "bytes": 259804,
+    "sha256": "621f3362a16e1469b31f7935584b46ab2e0e2ed39e21505f28628ef91e8fddf7"
+  },
+  "Assets/images/sprite-sport-motion-loco-payak.webp": {
+    "bytes": 206180,
+    "sha256": "8885408dd35f3a4158c5ce7a67c35cc12707aa249c5129a3e203497e0cc8a545"
+  },
+  "Assets/images/sprite-sport-motion-loco-ogun.webp": {
+    "bytes": 184548,
+    "sha256": "5d3b4c87085ef84860e528395365a7b5e0ef75b34d6ae470bd60224602ca4c5d"
+  },
+  "Assets/images/sprite-sport-motion-loco-sila.webp": {
+    "bytes": 174332,
+    "sha256": "e876479c4c08578043d172ba108815a84a6072966a908fb19ca2f3e319656b1c"
+  },
+  "Assets/images/sprite-sport-motion-loco-talagan.webp": {
+    "bytes": 197178,
+    "sha256": "726d537e2bdcd8e3cc2b2fd85fdd034cd1beca121edc2d3b5609a9d629bf1af6"
+  },
+  "Assets/images/sprite-armour-motion-loco-vayu.webp": {
+    "bytes": 337764,
+    "sha256": "8f4ddf24e1558a220486ea3026d9af47b56c38a4a808f6dffd52af4b2a1a31b7"
+  },
+  "Assets/images/sprite-armour-motion-loco-talagan.webp": {
+    "bytes": 247850,
+    "sha256": "4e37013e9f97b0965c17e0b630cc51f889032259ae50285548cacb9b85e79a2a"
+  },
+  "Assets/images/sprite-sport-motion-loco-vayu.webp": {
+    "bytes": 197864,
+    "sha256": "a8eeddf744b8330b30ad9f5fcfd43c3155ab6519bd10cd4d23da8ecb5a3c889d"
+  },
+  "Assets/images/sprite-sport-motion-loco-venus.webp": {
+    "bytes": 184378,
+    "sha256": "6fc720968375d726ef095374b69b0da3e606e94210e87404ec15c50be3c34ee6"
+  },
+  "Assets/images/sprite-armour-motion-loco-sila.webp": {
+    "bytes": 217788,
+    "sha256": "9a68c9d202d3f00b0f110207ca5a868a89354022bc9e5794afbf1ddf8ea76b8c"
+  },
+  "Assets/images/sprite-armour-motion-loco-venus.webp": {
+    "bytes": 258816,
+    "sha256": "e0712df8a4d2bda3391a0e75ab883fe3bcaea0dba1e805a00c6eb3236ba89283"
+  },
+  "Assets/images/sprite-sport-motion-loco-whiro.webp": {
+    "bytes": 224474,
+    "sha256": "90a34b153620ba3b8ccbbf879f11be518f351e5295864b06e181921e4f908d78"
+  },
+  "Assets/images/sprite-armour-motion-loco-rahu.webp": {
+    "bytes": 229902,
+    "sha256": "d01146077f633fb9b702bc5af33169b61bd646ca52e4abca38588c8806b9c2d5"
+  },
+  "Assets/images/sprite-armour-motion-loco-whiro.webp": {
+    "bytes": 224688,
+    "sha256": "a0ead39b5e69e8e679d1f63f6b58de37f11839d61216f9b1fa012d38fe41ae74"
+  },
+  "Assets/images/sprite-sport-motion-loco-falak.webp": {
+    "bytes": 215388,
+    "sha256": "bd13d0b0770b3bfacb03ac3ce01ce09d5e247d0ebb699b0641005adc9a41c18e"
+  },
+  "Assets/images/sprite-sport-motion-loco-rahu.webp": {
+    "bytes": 219502,
+    "sha256": "f0a062ce7e003ddf34e2a2dbfc18b6210593e2074f6856e40f0e95545b67ab6e"
+  },
+  "Assets/images/sprite-armour-motion-loco-falak.webp": {
+    "bytes": 281136,
+    "sha256": "2c848a62d286b5a90b057ebc50361aa27f79166f71efaaf8343f1d3eb5f1c111"
+  },
+  "Assets/images/sprite-sport-motion-loco-mictlantecuhtli.webp": {
+    "bytes": 240028,
+    "sha256": "dc7ad4c29a86df22707a124eda6759b881d75484831ca014a5458be377659940"
+  },
+  "Assets/images/sprite-armour-motion-loco-mictlantecuhtli.webp": {
+    "bytes": 288682,
+    "sha256": "d9d172cfdcddcc58b65e204c5bfe0765df4f26bf5274140dd57a5282f26539ca"
+  },
+  "Assets/images/sprite-armour-motion-loco-yaksha.webp": {
+    "bytes": 297654,
+    "sha256": "21a43ad109e4c3ac50ba7ce277dffba9f5011227cb17d19eff740dcbec784d52"
+  },
+  "Assets/images/sprite-sport-motion-loco-yaksha.webp": {
+    "bytes": 308214,
+    "sha256": "30292ac1c98caba02b7771f3360075202b9f3cf26877398e0c18e8e219dccc1d"
+  },
+  "Assets/images/sprite-armour-motion-loco-payak.webp": {
+    "bytes": 297488,
+    "sha256": "5c9da559a8856046f11f8af58539ae1578593f95e0174e3d5acb74ed9797a8ed"
+  },
+  "Assets/images/sprite-sport-motion-loco-dumangan.webp": {
+    "bytes": 253318,
+    "sha256": "beb3204b1504943f4598ef2d965e746471f7bcb040861bd9c5882ae273e58c78"
+  },
+  "Assets/images/sprite-sport-motion-loco-malingee.webp": {
+    "bytes": 269582,
+    "sha256": "43a180d772658d2034a811f1374136c61c7099bc1627689e71a440ceb6409f49"
+  },
+  "Assets/images/sprite-armour-motion-loco-malingee.webp": {
+    "bytes": 349638,
+    "sha256": "081029b23fbba74d4a660bdc3076a72c3e19e6a145686180090f1bf2ee92dc77"
+  },
+  "Assets/images/sprite-armour-motion-loco-dumangan.webp": {
+    "bytes": 343248,
+    "sha256": "139f34185e23bc9055455c97b2cd0fd9586f60656fef13ec1920fbeca811a43c"
+  },
+  "Assets/images/sprite-sport-motion-action-baekho.webp": {
+    "bytes": 261026,
+    "sha256": "7c2338278f377e14090f69c6f0b2916e0738f581239a63b7e8168028c1eeb925"
+  },
+  "Assets/images/sprite-armour-motion-action-cheongryong.webp": {
+    "bytes": 347882,
+    "sha256": "acf6280dc6e137835426adfe079b3908bcffc897e704c75420839ddaae49f0df"
+  },
+  "Assets/images/sprite-sport-motion-action-dokkaebi.webp": {
+    "bytes": 267620,
+    "sha256": "e38ceefa50fdfa43f03a6a2eef66e7180fb360be7ac25b8b8de5e3899662e817"
+  },
+  "Assets/images/sprite-armour-motion-action-chaos.webp": {
+    "bytes": 299684,
+    "sha256": "adaffe5ffde2fd0713fb950b0e762e9336e34e706fd6590ee35909fbe6021789"
+  },
+  "Assets/images/sprite-sport-motion-action-chaos.webp": {
+    "bytes": 268698,
+    "sha256": "52c14adb56e2059de67faec3941b4548e65e22acd2f16dfef4fc2378daefe68e"
+  },
+  "Assets/images/sprite-sport-motion-action-cheongryong.webp": {
+    "bytes": 266084,
+    "sha256": "c694648e943e1568c7f65e2012391441ef21a2338008e072bb6938e8e79b0b83"
+  },
+  "Assets/images/sprite-armour-motion-action-baekho.webp": {
+    "bytes": 313952,
+    "sha256": "1385c6004c5605719bfb289b93a8108e19a3bf6fc783cf7320292952c3fc702e"
+  },
+  "Assets/images/sprite-sport-motion-action-dumangan.webp": {
+    "bytes": 251448,
+    "sha256": "6ae962bc04b78c5442ad786c6af9badd39afcf7eeb7502e1fe5e61357da6fe34"
+  },
+  "Assets/images/sprite-armour-motion-action-dumangan.webp": {
+    "bytes": 352102,
+    "sha256": "8ad4f465aa52fa515ba62dd17818067144dc6456b49e49ddf432c32174553a8b"
+  },
+  "Assets/images/sprite-armour-motion-action-dokkaebi.webp": {
+    "bytes": 385448,
+    "sha256": "9ac00a9a3e35fe8e5dce029c4ddc6b33f465a18e84d0db6a73cf7ef5c51cba4a"
+  },
+  "Assets/images/sprite-armour-motion-action-erawan.webp": {
+    "bytes": 280176,
+    "sha256": "a00505af67bb1f9986199c7116cce1123d87b9cfb0751e0327589c79913b19db"
+  },
+  "Assets/images/sprite-sport-motion-action-erawan.webp": {
+    "bytes": 295588,
+    "sha256": "91edb5cd8b0915ae9ab32f3f4e95eea12738ea1eca943460f517371096c8db93"
+  },
+  "Assets/images/sprite-sport-motion-action-hachiman.webp": {
+    "bytes": 297718,
+    "sha256": "a04688f0571d3ce57f421404be86f672a4c5b76ca97effc2b07a2bbbd82d6c8a"
+  },
+  "Assets/images/sprite-armour-motion-action-hachiman.webp": {
+    "bytes": 359096,
+    "sha256": "0eb6702d4cebd8444d603bc4b5ee0afb55f4de15da1e0e54d709f38fc8fe7cf2"
+  },
+  "Assets/images/sprite-sport-motion-action-haetae.webp": {
+    "bytes": 270938,
+    "sha256": "14edf2ca4b40d0055fe9f84d632bdac17ca980f4fb9236f4b0811b3eec6945ff"
+  },
+  "Assets/images/sprite-armour-motion-action-haetae.webp": {
+    "bytes": 422582,
+    "sha256": "559ca4ce23907d4f03b262b3f7f3c29a9c033867a9d639ceaa70605b5a9ecfb3"
+  },
+  "Assets/images/sprite-sport-motion-action-hanuman.webp": {
+    "bytes": 311624,
+    "sha256": "cfd1fb2bc34a515c5eb92eb3051de74f917c31554eea7d4c82fd13f0391a90a8"
+  },
+  "Assets/images/sprite-armour-motion-action-hanuman.webp": {
+    "bytes": 383592,
+    "sha256": "d0a43df1e6db2d86ae151308e28870b583b2f6679b863dc9f3748d29f82e7b7f"
+  },
+  "Assets/images/sprite-sport-motion-action-hotei.webp": {
+    "bytes": 285630,
+    "sha256": "68b8573017dab44c6ff0e196c993b06cc9689084aa26c599f233b973745897bd"
+  },
+  "Assets/images/sprite-armour-motion-action-hotei.webp": {
+    "bytes": 353738,
+    "sha256": "cabded9712dc899fd44f64a386f461c1d32d38cdfe043e123dfb3cc8077c4539"
+  },
+  "Assets/images/sprite-sport-motion-action-hyeonmu.webp": {
+    "bytes": 275282,
+    "sha256": "961263dcd58488c27ad0aed706537d49cafb5a8a321846aff84af91b76333d20"
+  },
+  "Assets/images/sprite-armour-motion-action-jujak.webp": {
+    "bytes": 357996,
+    "sha256": "bbbf20eb2a32e053c44d5973ab5430c2c49ead5f400ef60cc9463ef196e112f8"
+  },
+  "Assets/images/sprite-armour-motion-action-hyeonmu.webp": {
+    "bytes": 346426,
+    "sha256": "62723795c87c13514aab3ad46aff5e24006200ec66f5203016799a2b6103f164"
+  },
+  "Assets/images/sprite-sport-motion-action-jujak.webp": {
+    "bytes": 279396,
+    "sha256": "98858f9e8c43ee9aefefa1e84bdcba7416b0216b8f21acac461e753080abfcd4"
+  },
+  "Assets/images/sprite-sport-motion-action-krating.webp": {
+    "bytes": 303272,
+    "sha256": "27cf2b450941ea27d9c094437095c372dfec1fda7f7bdb2ce2d6a2082182e78a"
+  },
+  "Assets/images/sprite-armour-motion-action-ogun.webp": {
+    "bytes": 353002,
+    "sha256": "b1c3502708763d3c115367068b112d33a742961f70981d6c09f663d0e692276a"
+  },
+  "Assets/images/sprite-armour-motion-action-krating.webp": {
+    "bytes": 279220,
+    "sha256": "a561493bda48fb9e039a36d1650e68def67c6e21819967a3091fc24a8ce7065f"
+  },
+  "Assets/images/sprite-sport-motion-action-ogun.webp": {
+    "bytes": 260872,
+    "sha256": "eac687eaf61c1b6e4ccc1f540020da28ab5b7ee9aaaea11cedd29e0f8f4f0fb3"
+  },
+  "Assets/images/sprite-sport-motion-action-sila.webp": {
+    "bytes": 267888,
+    "sha256": "1c333621347c55b45e2ff1c31667b393c07468eba3dabc685d0f137c648e0f41"
+  },
+  "Assets/images/sprite-sport-motion-action-payak.webp": {
+    "bytes": 284970,
+    "sha256": "a1ca070196a714260ab1474c3107ebe354e89e020f38515225b25e892aff1e5a"
+  },
+  "Assets/images/sprite-armour-motion-action-sila.webp": {
+    "bytes": 328592,
+    "sha256": "151f65f7f3ed72bf0fadca6a3ce6007df5b29f13aa64a7133aa15884a66a2003"
+  },
+  "Assets/images/sprite-sport-motion-action-talagan.webp": {
+    "bytes": 271180,
+    "sha256": "9280877eb67c535ce0bbc1f1c09861e2014d34ee6d5e52bae1ffd0d8182b2329"
+  },
+  "Assets/images/sprite-armour-motion-action-payak.webp": {
+    "bytes": 285170,
+    "sha256": "ac4b88070488c3dde5499968892e6b7243b605b5cc2f3c679a8f075b655b4a37"
+  },
+  "Assets/images/sprite-armour-motion-action-talagan.webp": {
+    "bytes": 357922,
+    "sha256": "de121ba6e12fac2f2dfd4f1d2857b0eb6edea8e020ce1bb4f63818655a328c4e"
+  },
+  "Assets/images/sprite-sport-motion-action-vayu.webp": {
+    "bytes": 327260,
+    "sha256": "ced854f3ae3763b3e334a2e72fef9104ff393c9385044e1f634dff7bbc0f464e"
+  },
+  "Assets/images/sprite-sport-motion-action-venus.webp": {
+    "bytes": 256834,
+    "sha256": "c9ffa470d3d9553356ec17ddca59745c6643e0908ac8f6cbc4ab2a407aa5121d"
+  },
+  "Assets/images/sprite-armour-motion-action-vayu.webp": {
+    "bytes": 464566,
+    "sha256": "05c537bd400c9755f13cfc38dfe5a8fd59eb408e972c2cd088342f2c8ecd1993"
+  },
+  "Assets/images/sprite-armour-motion-action-venus.webp": {
+    "bytes": 347440,
+    "sha256": "27d31c66b547ce13a2ae951901c19b7a4baf0bd4a45d69543ec2f323e1053461"
+  },
+  "Assets/images/sprite-armour-motion-action-yaksha.webp": {
+    "bytes": 279170,
+    "sha256": "5589fa04ccea504264993d7709a2ed5fff5220a25b9dc1b0bbd651c943cb87a8"
+  },
+  "Assets/images/sprite-sport-motion-action-yaksha.webp": {
+    "bytes": 343730,
+    "sha256": "52640a720ef47240688bb1339b4b3b752a7c2df6b3d3d25d7fd19abf1aed1c3e"
+  },
+  "Assets/images/sprite-sport-motion-action-whiro.webp": {
+    "bytes": 295318,
+    "sha256": "15cf2de421ea42cd8473ef0449191f32f62db23ba22f0b8cc33b7d725e6b3b0b"
+  },
+  "Assets/images/sprite-armour-motion-action-whiro.webp": {
+    "bytes": 353156,
+    "sha256": "7175d0465962964d86e14e4b05eb65d29d29ac358fe6081aa3ccf3317a2bc6ff"
+  },
+  "Assets/images/sprite-sport-motion-action-rahu.webp": {
+    "bytes": 326450,
+    "sha256": "6e16fb898ccb19b16fed58513e5551273b9a7a94b3387c89d0fc3488fae1f64b"
+  },
+  "Assets/images/sprite-armour-motion-action-rahu.webp": {
+    "bytes": 359188,
+    "sha256": "b352bb5c5a7731324ca6e06261c740a4ab010687405d2a2332e95a1c3cdfb014"
+  },
+  "Assets/images/sprite-armour-motion-action-falak.webp": {
+    "bytes": 432564,
+    "sha256": "51305398f39ac05fde50b2e678932dc09ab07239ed5e3bd893db1f3d3a21b2ab"
+  },
+  "Assets/images/sprite-sport-motion-action-falak.webp": {
+    "bytes": 303118,
+    "sha256": "ade1e934b54240ff50acc5bf9a4d97b661dc806ec12ec45bfd65502a9a78abc8"
+  },
+  "Assets/images/sprite-sport-motion-action-mictlantecuhtli.webp": {
+    "bytes": 337236,
+    "sha256": "ad19df611c9dca51cb0a5a7acb6b6e3bf0d5cf812fe44f50a93835e56449fd9c"
+  },
+  "Assets/images/sprite-armour-motion-action-mictlantecuhtli.webp": {
+    "bytes": 435768,
+    "sha256": "4fc045ac1e42e9dd266f76f095f7ef37a6088976a700e1c521e13cc9299f6836"
+  },
+  "Assets/images/sprite-armour-inbetween-baekho.webp": {
+    "bytes": 1538120,
+    "sha256": "164cbac3f5d298729a7c84685371ee3461956bde300e0a1a6a03f9eba980dfbe"
+  },
+  "Assets/images/sprite-armour-inbetween-chaos.webp": {
+    "bytes": 1523416,
+    "sha256": "b36a7da4915d159f88dd338f0c3e9dcf41c7d5377f54afbc8512ea9ac1a0b302"
+  },
+  "Assets/images/sprite-armour-inbetween-cheongryong.webp": {
+    "bytes": 1630286,
+    "sha256": "9091e4384e2e82b83f6e908944c59c53a632836760be432f66a0e04e2cb08b37"
+  },
+  "Assets/images/sprite-armour-inbetween-dokkaebi.webp": {
+    "bytes": 1535858,
+    "sha256": "734d4dc9fcedac6c497c673fb20f873bb67732e7de0565d127ffa6ee58ef06a3"
+  },
+  "Assets/images/sprite-armour-inbetween-dumangan.webp": {
+    "bytes": 1398716,
+    "sha256": "8e07c084698a88a35bbbee6b97bedb47023251fa10cc707e3b0ea515187a0af5"
+  },
+  "Assets/images/sprite-armour-inbetween-erawan.webp": {
+    "bytes": 1359388,
+    "sha256": "286eb8e2605d87791819153d7adc44d5984c59fdcbe585d43f7592d88e7aca24"
+  },
+  "Assets/images/sprite-armour-inbetween-falak.webp": {
+    "bytes": 2045868,
+    "sha256": "b216c752d016d86b7f846e53615beebfa90b9dd7df0ebc03df68191c6570e05f"
+  },
+  "Assets/images/sprite-armour-inbetween-hachiman.webp": {
+    "bytes": 1511558,
+    "sha256": "9f3981f2825790fcb691ea989ae6b514250cffc6f93c88eec378c2d3f06a2bab"
+  },
+  "Assets/images/sprite-armour-inbetween-haetae.webp": {
+    "bytes": 1851874,
+    "sha256": "4c96a0b669f09a5a4e515ddc652463a5579976a2604ceee9a9b3aacc3f064493"
+  },
+  "Assets/images/sprite-armour-inbetween-hanuman.webp": {
+    "bytes": 1577254,
+    "sha256": "258d759ae85caf7b6f22aced50fa47d451e70724d922ce8563a955ed20c96de4"
+  },
+  "Assets/images/sprite-armour-inbetween-hotei.webp": {
+    "bytes": 1523462,
+    "sha256": "3f8b657be804311cb3e8733439453b1c30ad2ec2b5365f1193c1673ee34923fd"
+  },
+  "Assets/images/sprite-armour-inbetween-hyeonmu.webp": {
+    "bytes": 1601722,
+    "sha256": "4defc25db58acd95c6868a27cc17b81b43a9ecdb8136e9b13432dbfe35874a86"
+  },
+  "Assets/images/sprite-armour-inbetween-jujak.webp": {
+    "bytes": 1332938,
+    "sha256": "a708c192252ca25062db7090c75758b70c71d26e2cc53d204dc615ac998063c3"
+  },
+  "Assets/images/sprite-armour-inbetween-krating.webp": {
+    "bytes": 1407588,
+    "sha256": "358eb386448a1fd1867970de369b56e9c0f4cc15dc9a84efc2b3da3656ef33f4"
+  },
+  "Assets/images/sprite-armour-inbetween-malingee.webp": {
+    "bytes": 1612290,
+    "sha256": "10978956e80714bf588e8ee035358c1fe477101beaeb19fe402a58027dbfe98c"
+  },
+  "Assets/images/sprite-armour-inbetween-mictlantecuhtli.webp": {
+    "bytes": 1588972,
+    "sha256": "4cf062dbe4ff564d10759f76bcd6b75971055b7f7572f6f0814309b32c545018"
+  },
+  "Assets/images/sprite-armour-inbetween-ogun.webp": {
+    "bytes": 1620594,
+    "sha256": "df08c0a090206e22944402ba43c0ccc3557975c4c23270f505b700f214ca7545"
+  },
+  "Assets/images/sprite-armour-inbetween-payak.webp": {
+    "bytes": 1128102,
+    "sha256": "bf086f337ed43ea6abd64df08b75972b6f4d372221e022e7b20b95a378f975a9"
+  },
+  "Assets/images/sprite-armour-inbetween-rahu.webp": {
+    "bytes": 1481182,
+    "sha256": "dd04efccf9941fab0e030219672881196f1169630e827d2d524c643c1c349012"
+  },
+  "Assets/images/sprite-armour-inbetween-sila.webp": {
+    "bytes": 1259962,
+    "sha256": "152be6a6a43c58db46dc9b7c4563c3c87f0c3d0b0010bccac1610b4448dc6819"
+  },
+  "Assets/images/sprite-armour-inbetween-talagan.webp": {
+    "bytes": 1504282,
+    "sha256": "7990afda90332c2da97b7a73e424d69b851b384f53601eeb97f0867883dbd7de"
+  },
+  "Assets/images/sprite-armour-inbetween-vayu.webp": {
+    "bytes": 1731876,
+    "sha256": "e60f9959694e0042f558ff7d139856637aff93020b2621c9d42dcf9f887fff5e"
+  },
+  "Assets/images/sprite-armour-inbetween-venus.webp": {
+    "bytes": 1844010,
+    "sha256": "fcf2857e0696bc1bc5f026a9f51bb4923c41c22c3f0cb5e4c86cb5f385540e80"
+  },
+  "Assets/images/sprite-armour-inbetween-whiro.webp": {
+    "bytes": 1318100,
+    "sha256": "128ee7e83884d0497f15e55cd67197189b261960b18eb27ad05765dfe3b7d20e"
+  },
+  "Assets/images/sprite-armour-inbetween-yaksha.webp": {
+    "bytes": 1518826,
+    "sha256": "091319147e9036b4cd8f5b5bb82357a9549bc7118e196a3a3f6f765ca41aae91"
+  },
+  "Assets/images/sprite-sport-inbetween-baekho.webp": {
+    "bytes": 874652,
+    "sha256": "d4bb87c98a4b5a9e790f6603c42141c3cd789faf7320685fb463cb2c4833f738"
+  },
+  "Assets/images/sprite-sport-inbetween-chaos.webp": {
+    "bytes": 1189306,
+    "sha256": "029d3aa72c5cb98758bf6513a56f78f87ac53dca0bcba06b039b512dbd3ec94b"
+  },
+  "Assets/images/sprite-sport-inbetween-cheongryong.webp": {
+    "bytes": 1171876,
+    "sha256": "babffb8cc2af1ad80f374bfcdb599ee56f4f995f791548970b8db31601d7eae3"
+  },
+  "Assets/images/sprite-sport-inbetween-dokkaebi.webp": {
+    "bytes": 1137860,
+    "sha256": "17513e6aa42fef5022e0e23f1f6f93e9945fc20f3822a3d5be3fc97c14308b48"
+  },
+  "Assets/images/sprite-sport-inbetween-dumangan.webp": {
+    "bytes": 1084866,
+    "sha256": "096f0a332ecab414e2496eafc2c8625d4657667fb4683355b975c69c1a88b077"
+  },
+  "Assets/images/sprite-sport-inbetween-erawan.webp": {
+    "bytes": 1312916,
+    "sha256": "e29e44e4fdfbd0d4edcc22891355e5ca2e61e5239008ad50a8f4a7fc31809010"
+  },
+  "Assets/images/sprite-sport-inbetween-falak.webp": {
+    "bytes": 1147358,
+    "sha256": "004f04dd936645066138f70a9a108e014dd135983c19ff0c333f9ffc72d5df99"
+  },
+  "Assets/images/sprite-sport-inbetween-hachiman.webp": {
+    "bytes": 1143096,
+    "sha256": "3788bccb69c5568fd925d8619f3ccddf66a04431f39f1abc3ed207b9abc75317"
+  },
+  "Assets/images/sprite-sport-inbetween-haetae.webp": {
+    "bytes": 1219902,
+    "sha256": "fe411dbe0ba2e9b6fb443c37768e54d5b8961e92ebe0c4c8c2a57bd2c4b54ee3"
+  },
+  "Assets/images/sprite-sport-inbetween-hanuman.webp": {
+    "bytes": 1235678,
+    "sha256": "9a1b0f38da0846b876c6dcd3570955e5903ca2799500171e226971f85cfbc6ca"
+  },
+  "Assets/images/sprite-sport-inbetween-hotei.webp": {
+    "bytes": 1286244,
+    "sha256": "14d9ec2568db4add2d91f4fdac8b2a18f15734e7a9fff0b49103ec2e5fa5270f"
+  },
+  "Assets/images/sprite-sport-inbetween-hyeonmu.webp": {
+    "bytes": 1111242,
+    "sha256": "e651773e1b38d2eccb7da814b9c3d6db45a1506e63bdf9fe81a3289341c2e259"
+  },
+  "Assets/images/sprite-sport-inbetween-jujak.webp": {
+    "bytes": 1108562,
+    "sha256": "89c4f3a0fd49c1807e1a6820bff235129bdbc5fbfd442a4aaff28ec0620390aa"
+  },
+  "Assets/images/sprite-sport-inbetween-krating.webp": {
+    "bytes": 1298112,
+    "sha256": "c43d0c5c0655cbf752abb4320322f1caf48435e60e70cf5a6f08ecdec1cae332"
+  },
+  "Assets/images/sprite-sport-inbetween-malingee.webp": {
+    "bytes": 1256260,
+    "sha256": "31bd0b2926941c101f9a572f4ffd1d398cfe54a799a0abad8b1f84a2ed6333a0"
+  },
+  "Assets/images/sprite-sport-inbetween-mictlantecuhtli.webp": {
+    "bytes": 1373818,
+    "sha256": "a2cfcdc126f57544680ee2e72b0106217d56a6b5585d3ac21da0d9c722f8ec2a"
+  },
+  "Assets/images/sprite-sport-inbetween-ogun.webp": {
+    "bytes": 1119334,
+    "sha256": "9300c70ddb753a887d834f0169e28b45166353d9e79c49800809a1ca71b2079e"
+  },
+  "Assets/images/sprite-sport-inbetween-payak.webp": {
+    "bytes": 1166234,
+    "sha256": "2bfd553c8d478360301515ca3c8723edd95bfee90c8e26423d4ef785f50096ca"
+  },
+  "Assets/images/sprite-sport-inbetween-rahu.webp": {
+    "bytes": 1333880,
+    "sha256": "b61cc3512f45534c64e60182c4219d5808e3104f620f854add3fcc5f1c291426"
+  },
+  "Assets/images/sprite-sport-inbetween-sila.webp": {
+    "bytes": 1054280,
+    "sha256": "94852f35230c23fe14d679bba921877132e353a00f74d2e1564a07caa6309fb2"
+  },
+  "Assets/images/sprite-sport-inbetween-talagan.webp": {
+    "bytes": 1305760,
+    "sha256": "826d2a3b547712957b36c355a675b30767f3c4f91f42eeeb8c4b8ce89d3813a1"
+  },
+  "Assets/images/sprite-sport-inbetween-vayu.webp": {
+    "bytes": 1158792,
+    "sha256": "50610a2f671b519967ab8a6095a721227fd101caf5a571503a97b5b5f3092549"
+  },
+  "Assets/images/sprite-sport-inbetween-venus.webp": {
+    "bytes": 1107672,
+    "sha256": "b4365a669b2550dd976e5f6c4cd089d2e2abaa4e647e90a7b7442d44fbcf4d2d"
+  },
+  "Assets/images/sprite-sport-inbetween-whiro.webp": {
+    "bytes": 1201582,
+    "sha256": "98e556ee3b19090467061b9852b3ed0f3af2511af87c8456baa9a768e2885b71"
+  },
+  "Assets/images/sprite-sport-inbetween-yaksha.webp": {
+    "bytes": 1482676,
+    "sha256": "f60d94fbad03110b197d5dafabed333805807a8328e0a57865f963d0f7bda973"
+  },
+  "Assets/images/face-baekho.webp": {
+    "bytes": 19828,
+    "sha256": "fb223af1511b432c8ccbb6993ba981cacefa1ddac97d2719153597dd47e0259e"
+  },
+  "Assets/images/face-chaos.webp": {
+    "bytes": 14616,
+    "sha256": "01caf650be8101adc89f2f4531c83df65a43185f6006c08e7962fd2dbf83ba48"
+  },
+  "Assets/images/face-cheongryong.webp": {
+    "bytes": 16576,
+    "sha256": "5fda49246db6994dc6730c9dcf53406314c1ba9934f99607e688ad7049541723"
+  },
+  "Assets/images/face-dokkaebi.webp": {
+    "bytes": 15670,
+    "sha256": "6a0a5e9a2dcb5cd3a84094b1ee0e00328002a82405ebab12625cc0bc9a663fab"
+  },
+  "Assets/images/face-dumangan.webp": {
+    "bytes": 15818,
+    "sha256": "36f5e58fc10dd3d505a34a7ba3b07a9013abd6f5c1cbcfa9dc39ec3029c20484"
+  },
+  "Assets/images/face-erawan.webp": {
+    "bytes": 20602,
+    "sha256": "fb51e84a7b273a4b93fc59a833e895f4bb19f541ae53762d10ad04a3928ec649"
+  },
+  "Assets/images/face-falak.webp": {
+    "bytes": 18664,
+    "sha256": "0d32883462373faeac99095960510ee6a1c2c05320430fd8c7247eee88e27702"
+  },
+  "Assets/images/face-hachiman.webp": {
+    "bytes": 19402,
+    "sha256": "d0c6cc034d35b1127ec4c2cef95870dd74a176a3c19fd0aa341d736fe8784c51"
+  },
+  "Assets/images/face-haetae.webp": {
+    "bytes": 17546,
+    "sha256": "266ae52c7197fad5b3e6603c2a617baee66b19102a1856b056557678d82ab2c3"
+  },
+  "Assets/images/face-hanuman.webp": {
+    "bytes": 22548,
+    "sha256": "3d7f501590add7c4c43eca14a80f93017c2a41275aa673e50533ef8b58adb408"
+  },
+  "Assets/images/face-hotei.webp": {
+    "bytes": 17358,
+    "sha256": "2243bf115e0aef7d7ebc6ed14473e2c4427f8e0e24b9863769ef3e08c8f1098f"
+  },
+  "Assets/images/face-hyeonmu.webp": {
+    "bytes": 17566,
+    "sha256": "21352310a202d81ea683a102b5af68863f0868ceb8baa9bc1d83d686ac574143"
+  },
+  "Assets/images/face-jujak.webp": {
+    "bytes": 18982,
+    "sha256": "24549d20972f546a0203383a2700c38b2ac5b26540cf98597041cb4c1e055f47"
+  },
+  "Assets/images/face-krating.webp": {
+    "bytes": 20022,
+    "sha256": "820b90ec1aa013f2d435a19eb16170978b02632c737dd5abd0c49de0c36730ab"
+  },
+  "Assets/images/face-malingee.webp": {
+    "bytes": 18468,
+    "sha256": "13cd3d4779f91aa7667e3986b7db6bf5f2c5e592809d32acf5ac7ad98dbfc2e9"
+  },
+  "Assets/images/face-mictlantecuhtli.webp": {
+    "bytes": 17324,
+    "sha256": "55abcf7c289acfc3c5434a9e70e8e9bbc722771b85ee43a221ca1c8b94df32e9"
+  },
+  "Assets/images/face-ogun.webp": {
+    "bytes": 15924,
+    "sha256": "994724d2ee9a5ffc970f07958a1fae1555f0681722a19936244d5ebba04c0c93"
+  },
+  "Assets/images/face-payak.webp": {
+    "bytes": 21728,
+    "sha256": "e3e40ecda8573901bb7b46f7d28e52cb03edc0cc260738f6c7a3e5b36c8e4a50"
+  },
+  "Assets/images/face-rahu.webp": {
+    "bytes": 16750,
+    "sha256": "978ee76573bf4a83ff6dd478f6818cd61ffb3b09fc75095090cf26a6fa78f203"
+  },
+  "Assets/images/face-sila.webp": {
+    "bytes": 14872,
+    "sha256": "a31cff89b00c09d9f22a758d913d5052eced69000eb7bc9430046d3afc0bbb85"
+  },
+  "Assets/images/face-talagan.webp": {
+    "bytes": 19356,
+    "sha256": "2e6b2ab01f838e482b924dfb9227aaab6f53e825fbaba71c0d743e4d15a754a1"
+  },
+  "Assets/images/face-vayu.webp": {
+    "bytes": 21012,
+    "sha256": "95a1839b142387bd4c54f6282cd5bc14b37ba2173293710478ae7d5641854911"
+  },
+  "Assets/images/face-venus.webp": {
+    "bytes": 17080,
+    "sha256": "c595916c55a24bb58474761394eec712110b6bf08d7d7425157bfb2ab42db5a1"
+  },
+  "Assets/images/face-whiro.webp": {
+    "bytes": 18884,
+    "sha256": "55eb180ea4a63af4e9c4ca53915f92bedeb0cfe0f2f2ffafb08d73b197bd2a37"
+  },
+  "Assets/images/face-yaksha.webp": {
+    "bytes": 21440,
+    "sha256": "b3f7df559f9a83ea2c37d18f3b21dbe993c6ab05c306078bf84583d4e89a4318"
+  },
+  "Assets/images/ui-champion-screen.webp": {
+    "bytes": 253344,
+    "sha256": "767e9f870453e23d62774d8c6b593639f0dc0dc1d39747106b6916dd4d100d14"
+  },
+  "Assets/images/ui-config-bg.webp": {
+    "bytes": 244020,
+    "sha256": "c57c8fe585235547a7c250a4f696b7f2984413a84b5b43abde5ad10184209951"
+  },
+  "Assets/images/ui-options-bg.webp": {
+    "bytes": 310792,
+    "sha256": "eaddaf452f1c477d58e719a59d5665784e1d84f2b1be9e861053195f7c01be41"
+  },
+  "Assets/images/ui-player-select.webp": {
+    "bytes": 203782,
+    "sha256": "f3a324966edfc141d22509b314a8128cf6bd068cd36a7cd84f17add7858f9924"
+  },
+  "Assets/images/ui-title-screen.webp": {
+    "bytes": 2092744,
+    "sha256": "b826ec5f623968437112cbf28794568b30eeafccd77ab9aa596dbb9f95e35358"
+  },
+  "Assets/images/ui-ghost-options-bg.webp": {
+    "bytes": 355570,
+    "sha256": "50e97699541674bd41f971ff30002ba41b0c20cbe729d6f25325a882a4d7cbb8"
+  },
+  "Assets/images/ui-ghost-config-bg.webp": {
+    "bytes": 258576,
+    "sha256": "26d303c8951c0437fae67e13793693e34829e989763bcffa3a3e75b960641ec7"
+  },
+  "Assets/images/ui-ghost-player-select.webp": {
+    "bytes": 295522,
+    "sha256": "01f12b35d4c1787e8b86ff7a31b49baada6a7681ef5a5da0c5c08e7d18f953df"
+  },
+  "Assets/sfx/v-baekho-intro.mp3": {
+    "bytes": 13889,
+    "sha256": "205720007e61f6eca020c2ea059c950571a2fffde6f8b9730aec89d8651775b1"
+  },
+  "Assets/sfx/v-baekho-attack1.mp3": {
+    "bytes": 19375,
+    "sha256": "1dcadc225c0dc63a84954d9988fe112bc53d43021dafbdfe51d1f19531eefaf9"
+  },
+  "Assets/sfx/v-baekho-attack2.mp3": {
+    "bytes": 12844,
+    "sha256": "296998fb6d8f692948147eb67c5e8e55c793b13383fa5ee0257b3296e593cc00"
+  },
+  "Assets/sfx/v-baekho-hit1.mp3": {
+    "bytes": 13105,
+    "sha256": "0d301658c306a9905c14d5ea9d8180daad9262d17359bdc7952dbf983c8cce02"
+  },
+  "Assets/sfx/v-baekho-hit2.mp3": {
+    "bytes": 13105,
+    "sha256": "4dbd65eb3e225d948f291e3290db2efd7a778e6f99d0ce1910ce03c3d2067e29"
+  },
+  "Assets/sfx/v-baekho-hit3.mp3": {
+    "bytes": 14673,
+    "sha256": "b31c502f2bc5b56181eec0ea6e0600af0f265ca25bdee572174c3605e5c6e036"
+  },
+  "Assets/sfx/v-baekho-special.mp3": {
+    "bytes": 19636,
+    "sha256": "df1cc3d680984ef463c716be971dde4014f43592dccf802bd0178cf218e22628"
+  },
+  "Assets/sfx/v-baekho-ko.mp3": {
+    "bytes": 20681,
+    "sha256": "6ef00b265d80e2369016a94f44487bf5616f8da217f1780fce9a4be5287b3a3e"
+  },
+  "Assets/sfx/v-baekho-victory.mp3": {
+    "bytes": 17024,
+    "sha256": "308e76906aa37c564509f17c0310e1181e4efaa504c3a57e8ccebb7f1dc1eaaf"
+  },
+  "Assets/sfx/v-baekho-defeat.mp3": {
+    "bytes": 6575,
+    "sha256": "9b5a66e35e282d6bac3373d57c2a7dc56ca5638eba7977b3cfce422aab31ee17"
+  },
+  "Assets/sfx/v-chaos-intro.mp3": {
+    "bytes": 18330,
+    "sha256": "bb4d80caca429c50fc8ad2b912c5d38081a36e69ff0a2fa4d5ca334a897771f6"
+  },
+  "Assets/sfx/v-chaos-attack1.mp3": {
+    "bytes": 15718,
+    "sha256": "2b7a0af52fd9bb9652fb7632b8f793f9eafe520fa823f3148998928a9bfff916"
+  },
+  "Assets/sfx/v-chaos-attack2.mp3": {
+    "bytes": 14411,
+    "sha256": "7d0e44b30d9eedb17091cff0af483b8e63cae9bbf58014106f109b3e80ff2395"
+  },
+  "Assets/sfx/v-chaos-hit1.mp3": {
+    "bytes": 16240,
+    "sha256": "b645cf1d23ae48123435759ae997c9d8c5bb080f113a01e13c84bfb15fb34419"
+  },
+  "Assets/sfx/v-chaos-hit2.mp3": {
+    "bytes": 12844,
+    "sha256": "2e2685d396d086d37255f98e212ebee555496c86c4c670e5531ad87dda008148"
+  },
+  "Assets/sfx/v-chaos-hit3.mp3": {
+    "bytes": 15718,
+    "sha256": "dd1506227e27e6d5233b7c801acc135e74ffadccb6bc38f98f8122f40dcf574b"
+  },
+  "Assets/sfx/v-chaos-special.mp3": {
+    "bytes": 18591,
+    "sha256": "d81408a22268b71debf31e8f75077707257df3b91776f02b42093cf3900edc73"
+  },
+  "Assets/sfx/v-chaos-ko.mp3": {
+    "bytes": 18330,
+    "sha256": "6718a6317df2b054eaea1277dea365f6179f47938ac7c5ccb16a58ada16e0132"
+  },
+  "Assets/sfx/v-chaos-victory.mp3": {
+    "bytes": 17546,
+    "sha256": "a13fa2f5ef6955616db481ebac82289084e09f89848de05d93da25c74dfd47e4"
+  },
+  "Assets/sfx/v-chaos-defeat.mp3": {
+    "bytes": 16240,
+    "sha256": "31d1b7c56a6d86d1cfc7eb8a92fe77a756b1a7302ad63f1eda029a761eecde9c"
+  },
+  "Assets/sfx/v-cheongryong-intro.mp3": {
+    "bytes": 6052,
+    "sha256": "422c2e5d965340a587539352b2aff5ac79cd68c1e90d8c6709334d2c8432432f"
+  },
+  "Assets/sfx/v-cheongryong-attack1.mp3": {
+    "bytes": 12322,
+    "sha256": "65403219fbad5441b6d9d0448564c6ccfc0909c9dc8a0962e06c1effa72036d9"
+  },
+  "Assets/sfx/v-cheongryong-attack2.mp3": {
+    "bytes": 14411,
+    "sha256": "7da539197a6e2a14d36c8d32b84c7bfb7199f120e146b35d563c740d4efacb9b"
+  },
+  "Assets/sfx/v-cheongryong-hit1.mp3": {
+    "bytes": 11538,
+    "sha256": "0879e095d14324bb8dd6c6036586c3c76012eee15f25f237888d82fb44c6e300"
+  },
+  "Assets/sfx/v-cheongryong-hit2.mp3": {
+    "bytes": 12322,
+    "sha256": "14b8a8fc07ea66f5111e87b718af105a5024b8d5ee7d12b7caad03aec3e247de"
+  },
+  "Assets/sfx/v-cheongryong-hit3.mp3": {
+    "bytes": 13366,
+    "sha256": "a38705a4d054cac749df902a6ac9b6e57ccd26e3d2af4b522378630e32a597f1"
+  },
+  "Assets/sfx/v-cheongryong-special.mp3": {
+    "bytes": 14934,
+    "sha256": "3410eb92019afec3630026f60443045ca673dfd2d855888e02877b65a498f365"
+  },
+  "Assets/sfx/v-cheongryong-ko.mp3": {
+    "bytes": 16501,
+    "sha256": "0b5b67c4748fefb4e098f924459c490c3d029be62efa5d98a4aa4b0ec683826c"
+  },
+  "Assets/sfx/v-cheongryong-victory.mp3": {
+    "bytes": 15456,
+    "sha256": "e69a02121bf665c8fc99956ec6f3b13e7f8f70464660e8c801eb009977a226cd"
+  },
+  "Assets/sfx/v-cheongryong-defeat.mp3": {
+    "bytes": 11538,
+    "sha256": "2cb800fecb7485270e0284115f4f909be3ed472437e9269117c45a98be9535be"
+  },
+  "Assets/sfx/v-dumangan-intro.mp3": {
+    "bytes": 19897,
+    "sha256": "4c2bec199947f35c2072288e06c98651ac9c0f09d465f3dafebec5d05508bf10"
+  },
+  "Assets/sfx/v-dumangan-attack1.mp3": {
+    "bytes": 14934,
+    "sha256": "7d09563f522e84f461f8594004f45da2295fe9224c9a8806d58b0a9ac9b4eac1"
+  },
+  "Assets/sfx/v-dumangan-attack2.mp3": {
+    "bytes": 15456,
+    "sha256": "3d556d80d3ee4e855f0a9699758495db5d92a65375e58d4e90f52767cc9f0bca"
+  },
+  "Assets/sfx/v-dumangan-hit1.mp3": {
+    "bytes": 14411,
+    "sha256": "96416d2532302005766ece420074ddcd19430ddedd3814e220e34b6ebb73de08"
+  },
+  "Assets/sfx/v-dumangan-hit2.mp3": {
+    "bytes": 12322,
+    "sha256": "d5b49b6e47f83ccabcac8f4c8a186a947b00911236f756c82c69c6fa6cbc47f4"
+  },
+  "Assets/sfx/v-dumangan-hit3.mp3": {
+    "bytes": 13105,
+    "sha256": "7d6e6f0b898abdf45498f557492883c12be37fa58147dd8eec71f66d939efcff"
+  },
+  "Assets/sfx/v-dumangan-special.mp3": {
+    "bytes": 16501,
+    "sha256": "d7cead73bfcd8b82880d7c1398b78dfc339694d027558cd80169b781341c7ade"
+  },
+  "Assets/sfx/v-dumangan-ko.mp3": {
+    "bytes": 17546,
+    "sha256": "407432ef7a3e5e59a96759ffa9eceab21f67767fd804277a6780e2e561c99ca4"
+  },
+  "Assets/sfx/v-dumangan-victory.mp3": {
+    "bytes": 18069,
+    "sha256": "8c559c8696b9889713e3d5833886f46837be7bbcb9ba9c5121c725d084cae908"
+  },
+  "Assets/sfx/v-dumangan-defeat.mp3": {
+    "bytes": 15979,
+    "sha256": "b7f83f9b23b1485d2081b0028511d0252c9459a0449a474312b7cabec93cafc5"
+  },
+  "Assets/sfx/v-erawan-intro.mp3": {
+    "bytes": 17024,
+    "sha256": "332664d10419b94ace4600073e1286cc867b199ee17603701143b7c60dca38c4"
+  },
+  "Assets/sfx/v-erawan-attack1.mp3": {
+    "bytes": 15979,
+    "sha256": "3c74230548a378ba195a4ec6871e33ab1150af01bb77cc7e0721482c3efc873c"
+  },
+  "Assets/sfx/v-erawan-attack2.mp3": {
+    "bytes": 16762,
+    "sha256": "18f39a67b62f393974aae4ea99fa1de5b3bada184106c10ae1a1298c8111014b"
+  },
+  "Assets/sfx/v-erawan-hit1.mp3": {
+    "bytes": 14673,
+    "sha256": "5190601a90ab94e62d9a59388dc09eee35e0274481f871025b3e3792267d89c0"
+  },
+  "Assets/sfx/v-erawan-hit2.mp3": {
+    "bytes": 15195,
+    "sha256": "a59bd43d4060e8ea56284f4bbef44bfc55d8782bad8cad5feb6a087c6e42f659"
+  },
+  "Assets/sfx/v-erawan-hit3.mp3": {
+    "bytes": 14150,
+    "sha256": "72891f05d58a1020fc038d6076008477ef0211ab1a3c5670f11254dd6817a964"
+  },
+  "Assets/sfx/v-erawan-special.mp3": {
+    "bytes": 10754,
+    "sha256": "48cce02b2db6da6c00d6ed2d69cc0f87bf585c0f2d125326a509fe7efe942691"
+  },
+  "Assets/sfx/v-erawan-ko.mp3": {
+    "bytes": 18852,
+    "sha256": "ab06b1b7028c3fc2b83d7348bcae654f5c8857af530f80bd6f18c9eeb728eb69"
+  },
+  "Assets/sfx/v-erawan-victory.mp3": {
+    "bytes": 14411,
+    "sha256": "3537915210283e7a821e830ab30a9c3a3769d22affe0ab29e9c90690861afb5c"
+  },
+  "Assets/sfx/v-erawan-defeat.mp3": {
+    "bytes": 11015,
+    "sha256": "66e820fdf1cfb6d17aee40b86f8f625ab81b55e1933036511ff0296f8482d1e0"
+  },
+  "Assets/sfx/v-hachiman-intro.mp3": {
+    "bytes": 6313,
+    "sha256": "8ad48a4acbbd82d8151b1edf5e394e60d9ca8592413bcdcc7d3fbf19897d1a53"
+  },
+  "Assets/sfx/v-hachiman-attack1.mp3": {
+    "bytes": 9971,
+    "sha256": "c6b842e1775512b4cbe451c5cd454efd7a740bdf256393379942d4940ba69f6c"
+  },
+  "Assets/sfx/v-hachiman-attack2.mp3": {
+    "bytes": 13366,
+    "sha256": "7521eb37e2a75e6b1eb07e42c0b8d5cf58a89be37c9eebe468f7b06a6aaedc79"
+  },
+  "Assets/sfx/v-hachiman-hit1.mp3": {
+    "bytes": 9187,
+    "sha256": "2b7db5910822afc45f3d04f4e05b76f1dd892a1c63d9c1414dcdc8c54f6ffafe"
+  },
+  "Assets/sfx/v-hachiman-hit2.mp3": {
+    "bytes": 8403,
+    "sha256": "2fed0528466cc5fc1d88b4a3a9ed9a1aa30d0ef64d831bc21778d6dd45c39840"
+  },
+  "Assets/sfx/v-hachiman-hit3.mp3": {
+    "bytes": 10754,
+    "sha256": "a41e0d849da4a3f9fe57f4ddcfed6b686dcb22ddc411483eb913f6687a909248"
+  },
+  "Assets/sfx/v-hachiman-special.mp3": {
+    "bytes": 14150,
+    "sha256": "04616d369c3a8bcaa352188bf6dc61c7079b2bf2e447548c0ecdaf7bb4aa0f0b"
+  },
+  "Assets/sfx/v-hachiman-ko.mp3": {
+    "bytes": 11538,
+    "sha256": "c2066f49cee9081dd612957ae6b9cd728d3e95990cd87642f30cd1e288345008"
+  },
+  "Assets/sfx/v-hachiman-victory.mp3": {
+    "bytes": 12322,
+    "sha256": "7cb356e3985bf2abd3edc67efb18aa23cd3b03ffac60c04855b07bf85a04ded8"
+  },
+  "Assets/sfx/v-hachiman-defeat.mp3": {
+    "bytes": 12060,
+    "sha256": "ad45584f8afc502b22c096d6de0b026e4386a43763d95a0353ca944c2df92cd8"
+  },
+  "Assets/sfx/v-haetae-intro.mp3": {
+    "bytes": 18330,
+    "sha256": "556ad883c8fbf89eb4ef8ef3ffffe81b17d7e4da8251fb354d40eb6d7cf9337e"
+  },
+  "Assets/sfx/v-haetae-attack1.mp3": {
+    "bytes": 15718,
+    "sha256": "dde1a4a71e099b210de104ff9e6501f5efc3fb249d58091b017f057ebdbd2b3d"
+  },
+  "Assets/sfx/v-haetae-attack2.mp3": {
+    "bytes": 14934,
+    "sha256": "ad8e463d3a4de5f71c7ad419d895eff96f9a1f86fe04618400f3ad504d9d6a8d"
+  },
+  "Assets/sfx/v-haetae-hit1.mp3": {
+    "bytes": 18069,
+    "sha256": "8ef0a6a0660b47eaf82582980a3b8c59a8ce7bfa7febb5194e13f429abd02f17"
+  },
+  "Assets/sfx/v-haetae-hit2.mp3": {
+    "bytes": 15456,
+    "sha256": "30ee4f5c44be18e48f04a8af5a20175ce1a8868cef078f4fac298fc30a2b14e4"
+  },
+  "Assets/sfx/v-haetae-hit3.mp3": {
+    "bytes": 15979,
+    "sha256": "ad0e788f3dd6dd24cbf218eb571d67a7cd5930129984678fd1dd531c9d67cde2"
+  },
+  "Assets/sfx/v-haetae-special.mp3": {
+    "bytes": 15456,
+    "sha256": "493b7de6e7f9846eb5f598731efa0271d1fa221fe22e0bb88bbeaff6ced90fd2"
+  },
+  "Assets/sfx/v-haetae-ko.mp3": {
+    "bytes": 16762,
+    "sha256": "a83bbf334f41bf4e839ac7e210e47285e579348d002ac9363a57404ec421f386"
+  },
+  "Assets/sfx/v-haetae-victory.mp3": {
+    "bytes": 16762,
+    "sha256": "e388ae2aa8273343eee079c160955e89b0adac76a945da7073324e430214187c"
+  },
+  "Assets/sfx/v-haetae-defeat.mp3": {
+    "bytes": 16762,
+    "sha256": "681b18bb2d0eb31285ea305b6838bc25b8b52804aa19d7d67f0733166ef1e41c"
+  },
+  "Assets/sfx/v-hanuman-intro.mp3": {
+    "bytes": 18069,
+    "sha256": "578ef2cb4c6c311e76a0e9d6f30dd6a971d2793d05f9b45901729246f46e0179"
+  },
+  "Assets/sfx/v-hanuman-attack1.mp3": {
+    "bytes": 14150,
+    "sha256": "b00cf7c20cbaaba7aa3160fe34876f56534fb1a09e2061e5301c89dc5c428340"
+  },
+  "Assets/sfx/v-hanuman-attack2.mp3": {
+    "bytes": 12322,
+    "sha256": "fd683515e4cffe4b687507d6bce9d90454a1e61163c2c2e6685804559389c652"
+  },
+  "Assets/sfx/v-hanuman-hit1.mp3": {
+    "bytes": 13889,
+    "sha256": "037a20180cc924ae9298670724ae4e767721122407187c02f0d9923c2b9bcc02"
+  },
+  "Assets/sfx/v-hanuman-hit2.mp3": {
+    "bytes": 15195,
+    "sha256": "e881a2e68236afdab9a142dc0f7f9a7a5d47118291e65b4636845092e6754c92"
+  },
+  "Assets/sfx/v-hanuman-hit3.mp3": {
+    "bytes": 12844,
+    "sha256": "ed0fc5b46f8d3c10b86f1f9743631155041879a7fe929a6ee9ed69cd05b53616"
+  },
+  "Assets/sfx/v-hanuman-special.mp3": {
+    "bytes": 11799,
+    "sha256": "e03d670f77b263e3172a7bb6cb8f9e58582dec4c80c0b6eb3e378d632174a235"
+  },
+  "Assets/sfx/v-hanuman-ko.mp3": {
+    "bytes": 16762,
+    "sha256": "a99d027e4b97478fd3a5647c2f531e4c40d3c033f542acce6f7ef3ad3563ebc6"
+  },
+  "Assets/sfx/v-hanuman-victory.mp3": {
+    "bytes": 7097,
+    "sha256": "863620dc1b56763332ca8effddc0da54bd49b35351aaeb349803f509df33cea6"
+  },
+  "Assets/sfx/v-hanuman-defeat.mp3": {
+    "bytes": 11015,
+    "sha256": "a569100a1415dfc4ac90c3543691d7542bd3b3e40b4ace4ec12f33d09bc227bb"
+  },
+  "Assets/sfx/v-hotei-intro.mp3": {
+    "bytes": 15718,
+    "sha256": "ca5f76463938b19b1fa00b231feb42edc15065c6c99eb082f45053b697dd4efb"
+  },
+  "Assets/sfx/v-hotei-attack1.mp3": {
+    "bytes": 11277,
+    "sha256": "40395e34bca22dfab471a8c7079bc5ac874d9f921fcd6f040f4c390eb4c249f6"
+  },
+  "Assets/sfx/v-hotei-attack2.mp3": {
+    "bytes": 14673,
+    "sha256": "ff667b378666c053c05a3c0fca6287401a6eef216b991166d6ad9a4ed3076630"
+  },
+  "Assets/sfx/v-hotei-hit1.mp3": {
+    "bytes": 14673,
+    "sha256": "7d9f453a712223ba7e258e9f62ed0e71c5cb6555d2fb51f2902ea94e3442ec89"
+  },
+  "Assets/sfx/v-hotei-hit2.mp3": {
+    "bytes": 13366,
+    "sha256": "1def0381b8df224eabbd5184d1c8b4a06da6bd49ebaf79d32a278d3953c35428"
+  },
+  "Assets/sfx/v-hotei-hit3.mp3": {
+    "bytes": 12844,
+    "sha256": "f08539b673bdb99ba4356d63e11ec71d67ce5a1aca098ceeb0c671a51922668e"
+  },
+  "Assets/sfx/v-hotei-special.mp3": {
+    "bytes": 16762,
+    "sha256": "1570ddc7019eaf1fdc534cb4e8166079fae345be6b0e64e63be834c00d4077aa"
+  },
+  "Assets/sfx/v-hotei-ko.mp3": {
+    "bytes": 17024,
+    "sha256": "75b081f561adef0212679b19354b0c76f75e1d5e1ed1960a67c0925092fc37c9"
+  },
+  "Assets/sfx/v-hotei-victory.mp3": {
+    "bytes": 20942,
+    "sha256": "caa86334a314593057171a538a158c0f94ee380c73010367e002024ecf1b74fb"
+  },
+  "Assets/sfx/v-hotei-defeat.mp3": {
+    "bytes": 9971,
+    "sha256": "11bf5acf198d45436a2c097f9e8ed5ca2ddcd3a04e76f920c80d6c80c8254e14"
+  },
+  "Assets/sfx/v-hyeonmu-intro.mp3": {
+    "bytes": 18591,
+    "sha256": "8a8f8676e03a9b5a5db7187bcdbc5849ac64055de04887a10cd2ef16036ca062"
+  },
+  "Assets/sfx/v-hyeonmu-attack1.mp3": {
+    "bytes": 12583,
+    "sha256": "de2524eaa445ca3eaabad028c31f6390700f506a17ebce7cbf13f80210ea1564"
+  },
+  "Assets/sfx/v-hyeonmu-attack2.mp3": {
+    "bytes": 15195,
+    "sha256": "3b1fabb9f6afe9b2fd184a9c8d443601a4f604dfeaec08c1afb20610064529d5"
+  },
+  "Assets/sfx/v-hyeonmu-hit1.mp3": {
+    "bytes": 13105,
+    "sha256": "8484097b9124927ff01db0e59059e2a6f4353775edd92fa2d9a5684ecadd7196"
+  },
+  "Assets/sfx/v-hyeonmu-hit2.mp3": {
+    "bytes": 15195,
+    "sha256": "cb9d3d5780492e9e783cea62e86be30dec69030a8a9661a4e0e8e96e5177c006"
+  },
+  "Assets/sfx/v-hyeonmu-hit3.mp3": {
+    "bytes": 14934,
+    "sha256": "aaa8c5e84069623b5e0413c6bdb42db3d932fce4e9e69fb664c96c95120bc835"
+  },
+  "Assets/sfx/v-hyeonmu-special.mp3": {
+    "bytes": 14411,
+    "sha256": "06ab0682882fe21c53e5cb3446329bcd8d648d49d469fc67f781a256b41a19b2"
+  },
+  "Assets/sfx/v-hyeonmu-ko.mp3": {
+    "bytes": 13889,
+    "sha256": "0e8bdd0d309d7b010729a6277853e3f92eb9a08ddfc757b5775462a919a0bb6d"
+  },
+  "Assets/sfx/v-hyeonmu-victory.mp3": {
+    "bytes": 10754,
+    "sha256": "b91bb9426d48739815a55a2b3d3f028deda1593aa14da859858e817733367279"
+  },
+  "Assets/sfx/v-hyeonmu-defeat.mp3": {
+    "bytes": 11277,
+    "sha256": "abbb45db1b51762058cd7ecd81f5775724f2046a8f181481e19bdf98c5d3bf3c"
+  },
+  "Assets/sfx/v-jujak-intro.mp3": {
+    "bytes": 16240,
+    "sha256": "7bff14e4cba9bba71f79834dff0390cfe2e863654b1d718d0f710d936b30f65f"
+  },
+  "Assets/sfx/v-jujak-attack1.mp3": {
+    "bytes": 12583,
+    "sha256": "87774f108d525882ca781f0d988fd403ac54e607028b05d5fe092ac4dbfc9596"
+  },
+  "Assets/sfx/v-jujak-attack2.mp3": {
+    "bytes": 16240,
+    "sha256": "36cfb30b4a2adc1b330997c5b82f3ae176957a27e7d813e01da978742ee0ab86"
+  },
+  "Assets/sfx/v-jujak-hit1.mp3": {
+    "bytes": 13889,
+    "sha256": "bc74bc767caff2e816f96ce4bdfc471e070a49eb981ff53e526f6eb0cb16abc0"
+  },
+  "Assets/sfx/v-jujak-hit2.mp3": {
+    "bytes": 16501,
+    "sha256": "00b21a6c3e61d3ba19761e6796322a0f0648c5912d7ad631df424df7274ccc29"
+  },
+  "Assets/sfx/v-jujak-hit3.mp3": {
+    "bytes": 12060,
+    "sha256": "3fed79c86f19746dd488a6d172ec95aef267224814e3b824ee62fe7e3c57dc4c"
+  },
+  "Assets/sfx/v-jujak-special.mp3": {
+    "bytes": 14411,
+    "sha256": "83293d3676949ed8f718fd03e3d3eaf10f8f4e479f2febd81122b49ff29f64e3"
+  },
+  "Assets/sfx/v-jujak-ko.mp3": {
+    "bytes": 16501,
+    "sha256": "8e611e87602a7cce954a16b5480abe78105480317e3741361b50eb11edfc3636"
+  },
+  "Assets/sfx/v-jujak-victory.mp3": {
+    "bytes": 17285,
+    "sha256": "84a464ccf301fb12e972c8300e033ffb803ecb69f8588d31cef7833469f61d23"
+  },
+  "Assets/sfx/v-jujak-defeat.mp3": {
+    "bytes": 18591,
+    "sha256": "7e83828cbdc012dd9b34a93f23aa29a513032e79bd990817fd433a72bcd05b9b"
+  },
+  "Assets/sfx/v-krating-intro.mp3": {
+    "bytes": 16762,
+    "sha256": "54270c04f8d7b2d65fef7d21bd150ce71022e7f42d8df723db6c152b9e509f1e"
+  },
+  "Assets/sfx/v-krating-attack1.mp3": {
+    "bytes": 14934,
+    "sha256": "7c0eb07c9d2c8aabd7ebd2ade01f12e715d439c302b2fe1e68cc7f45f567a829"
+  },
+  "Assets/sfx/v-krating-attack2.mp3": {
+    "bytes": 11538,
+    "sha256": "ee4c5c302e2c3a19344fc51a9636ea7eb606e3b928358d9d9a6202762555736d"
+  },
+  "Assets/sfx/v-krating-hit1.mp3": {
+    "bytes": 11277,
+    "sha256": "de2298b6844bc74b343f527013535499a6d4636f29fc114159b459242c9329af"
+  },
+  "Assets/sfx/v-krating-hit2.mp3": {
+    "bytes": 15195,
+    "sha256": "ed280fe071374ab9fc5aaf66865a9c12afd3fccc4eee5700f44d9442b9ef4ecf"
+  },
+  "Assets/sfx/v-krating-hit3.mp3": {
+    "bytes": 11538,
+    "sha256": "368b9e20c920133d920b4649677cd814f4f5346548d6ef3a3406119373d09ca2"
+  },
+  "Assets/sfx/v-krating-special.mp3": {
+    "bytes": 16240,
+    "sha256": "03a8066c951fd7874a9517d84d70573ff8a487ec544d03ccb3f9a21f4d1663bc"
+  },
+  "Assets/sfx/v-krating-ko.mp3": {
+    "bytes": 15195,
+    "sha256": "ecf4e1c04d80bbbc811bdd062c24ddc0069f8d5b0459c4de9ac99b91df346569"
+  },
+  "Assets/sfx/v-krating-victory.mp3": {
+    "bytes": 15718,
+    "sha256": "c26eda5904fe9863a29c6779a55dfa1daf393404e8606b00fd23721d502b142b"
+  },
+  "Assets/sfx/v-krating-defeat.mp3": {
+    "bytes": 17546,
+    "sha256": "024926511202110e9afac1a96bee6b2a4030b9f3cb281d51c1811567cb3736df"
+  },
+  "Assets/sfx/v-malingee-intro.mp3": {
+    "bytes": 17546,
+    "sha256": "6385a97b3f0b528a4b0ad1c3cd80dfc168b3a98f77c06f3ac2a58b84f63c2099"
+  },
+  "Assets/sfx/v-malingee-attack1.mp3": {
+    "bytes": 13628,
+    "sha256": "565f06f42bab0811b0d7c8bc4a0d7aa97dfaec5b2f86c88475ded3f7ed39cc21"
+  },
+  "Assets/sfx/v-malingee-attack2.mp3": {
+    "bytes": 15195,
+    "sha256": "df5cbc2128676721e1e099ad7ccf753aa7bde8b457d7c0757946d6ba867a8be7"
+  },
+  "Assets/sfx/v-malingee-hit1.mp3": {
+    "bytes": 12583,
+    "sha256": "ef5f99ad8de884ed8703b75e3f2c6f138edb6beb86b552c7327201279ddfca1b"
+  },
+  "Assets/sfx/v-malingee-hit2.mp3": {
+    "bytes": 14411,
+    "sha256": "0403bf0d52e33d945932571d43d0ad02380c3c3a7e97d80606ee6816c9bb532e"
+  },
+  "Assets/sfx/v-malingee-hit3.mp3": {
+    "bytes": 15718,
+    "sha256": "33ac38db17cbf66b2ab232a1847d5537f27a23a557bb87188266d20b9bd193ec"
+  },
+  "Assets/sfx/v-malingee-special.mp3": {
+    "bytes": 15718,
+    "sha256": "935f4dd8c72de53a6a7e839396a4a80777da33ceaf9b144f298bbaef3dc4e8e7"
+  },
+  "Assets/sfx/v-malingee-ko.mp3": {
+    "bytes": 15456,
+    "sha256": "0873370e4a856ccea7723e542c190bfaf086f9d12a69a46098f682d8284a9a5a"
+  },
+  "Assets/sfx/v-malingee-victory.mp3": {
+    "bytes": 18330,
+    "sha256": "9cc1b82f51239249de9a99e1ecdc79542be220d3b7108ad2fbc22c337cbfc178"
+  },
+  "Assets/sfx/v-malingee-defeat.mp3": {
+    "bytes": 17024,
+    "sha256": "d3755e427d30aabec034743abaed0ec806c5958f26e307c5fa394e39a4fa55b8"
+  },
+  "Assets/sfx/v-ogun-intro.mp3": {
+    "bytes": 17024,
+    "sha256": "0fb186c36475a1b406f069023a27bc0dfb96b54ed32f10e29160d08d0d5fc026"
+  },
+  "Assets/sfx/v-ogun-attack1.mp3": {
+    "bytes": 15195,
+    "sha256": "64ddf079699b0c7c5154208bfbfbb1f45e6cb836240a90f6a01be99f4dc85f41"
+  },
+  "Assets/sfx/v-ogun-attack2.mp3": {
+    "bytes": 13105,
+    "sha256": "4fb44e320cc29e0a22e394c1d4d594126d00c1f678d0322826e75f358d85b22c"
+  },
+  "Assets/sfx/v-ogun-hit1.mp3": {
+    "bytes": 17546,
+    "sha256": "030406a27086938bd9182f368185587c4a5902be0b167b4d9c378df6ab0ba315"
+  },
+  "Assets/sfx/v-ogun-hit2.mp3": {
+    "bytes": 13889,
+    "sha256": "a63a8136febcbb5884e5044fe1362667a5fbd258e9bfb88d82a16456cf14223c"
+  },
+  "Assets/sfx/v-ogun-hit3.mp3": {
+    "bytes": 12060,
+    "sha256": "28c8a479d3c6afc93125b2fc0fb4e36247d2cbf914cf1b13b3ce470b935f6ba2"
+  },
+  "Assets/sfx/v-ogun-special.mp3": {
+    "bytes": 16240,
+    "sha256": "2a462961206019d1ee90be98e4d13083df7e27f340c4db77886c73d8a2306ac4"
+  },
+  "Assets/sfx/v-ogun-ko.mp3": {
+    "bytes": 17546,
+    "sha256": "691ebb6fdfa280f23119283203015215ffaf552a1ac29f9ce869bf48ef400a08"
+  },
+  "Assets/sfx/v-ogun-victory.mp3": {
+    "bytes": 17807,
+    "sha256": "7de0abc80c569e227819c035e0293606d13f962b26c990d131cebce84d0d805e"
+  },
+  "Assets/sfx/v-ogun-defeat.mp3": {
+    "bytes": 14150,
+    "sha256": "a8adbfbf97c2ad4dff9491e2736090ce1a4120ede772b06ddde0f46a8dba441a"
+  },
+  "Assets/sfx/v-payak-intro.mp3": {
+    "bytes": 16762,
+    "sha256": "18fad9d0badd30e0f67c13aa20581f81de9dd0fda2ee642a63c0dd9e9caf04b4"
+  },
+  "Assets/sfx/v-payak-attack1.mp3": {
+    "bytes": 16240,
+    "sha256": "9dcaa18cdeacf27174cb075bab8ddab6f6e8ed93b61c4e492a66055f95aee607"
+  },
+  "Assets/sfx/v-payak-attack2.mp3": {
+    "bytes": 16240,
+    "sha256": "9d3ef038e1e8c20cea45f0a13852e60d97d72decdfc5da2cf87f2b5b52b1e8df"
+  },
+  "Assets/sfx/v-payak-hit1.mp3": {
+    "bytes": 15456,
+    "sha256": "3d7b7e6d900c5d33effc48108eaa01bb0410f39ff1da1c067dd28f8895697829"
+  },
+  "Assets/sfx/v-payak-hit2.mp3": {
+    "bytes": 15195,
+    "sha256": "6963aab03bf7cd219f467e0525bf66fd170f96341c37c5f2bc752620e7505135"
+  },
+  "Assets/sfx/v-payak-hit3.mp3": {
+    "bytes": 9971,
+    "sha256": "d2e04535e97cd136b979fb032969c84254122ce7f59eaf64341f1babca1ab35d"
+  },
+  "Assets/sfx/v-payak-special.mp3": {
+    "bytes": 16501,
+    "sha256": "fb8a0c49ad6f5a03354e4f51e4eaf372c486983eef519396affd1a61696e7381"
+  },
+  "Assets/sfx/v-payak-ko.mp3": {
+    "bytes": 17546,
+    "sha256": "c446c90a58ce41eaefcfb41b1b5c5d95922ee6bb4cc841dc813c588991a1ab41"
+  },
+  "Assets/sfx/v-payak-victory.mp3": {
+    "bytes": 17024,
+    "sha256": "a0b4c521edf174a0a18099a8ef05a835ed53a6c23e9e4bc1c7a9135a1706173b"
+  },
+  "Assets/sfx/v-payak-defeat.mp3": {
+    "bytes": 16762,
+    "sha256": "16a85245982309ce7545a7293f480e33d4f92893fdbcec54377f207976db0356"
+  },
+  "Assets/sfx/v-sila-intro.mp3": {
+    "bytes": 17285,
+    "sha256": "f94af0268a80414db9465efaab277d25fd2dc640489e3aaa59227c16c70f0809"
+  },
+  "Assets/sfx/v-sila-attack1.mp3": {
+    "bytes": 14411,
+    "sha256": "e14a5b32bf1c67993a3d37dc34cc0328c8f4c631289baaadb4de0487dbfa2746"
+  },
+  "Assets/sfx/v-sila-attack2.mp3": {
+    "bytes": 16240,
+    "sha256": "b62d2a9cc85f4861784763cbaa8b46f0b282413e966494b62e5df9f0bd4546f0"
+  },
+  "Assets/sfx/v-sila-hit1.mp3": {
+    "bytes": 11538,
+    "sha256": "00496e38086a41b2ae451fbb2de5e5aeb32790b68a2f2008c48ae864ee715ad0"
+  },
+  "Assets/sfx/v-sila-hit2.mp3": {
+    "bytes": 4485,
+    "sha256": "1e520211807f906fcef539c71b70590fdd5a0430d01a9ae2a6c594c9798d599a"
+  },
+  "Assets/sfx/v-sila-hit3.mp3": {
+    "bytes": 12583,
+    "sha256": "d10c1029fe72125259ead2d38be22fb9a2d80fe1f8a57f7a00df188fa3dcef0f"
+  },
+  "Assets/sfx/v-sila-special.mp3": {
+    "bytes": 12844,
+    "sha256": "54fc64b8e9708a96341c6a70241804a4633b5dda8594bcdcadc88e1692a205f2"
+  },
+  "Assets/sfx/v-sila-ko.mp3": {
+    "bytes": 16501,
+    "sha256": "05031ce61977857d2b648de3928a012743e50e47b25d7460a4939fa4106fb35f"
+  },
+  "Assets/sfx/v-sila-victory.mp3": {
+    "bytes": 15979,
+    "sha256": "b17359d94a6755f27a1dd59210d0d50737154dae546f616fdcc6c2f8c2b816eb"
+  },
+  "Assets/sfx/v-sila-defeat.mp3": {
+    "bytes": 18591,
+    "sha256": "c4ba9da22c0f8c8dcda81bc4626373aa0ac6313ca412d4c0d3fe5a85bed4111f"
+  },
+  "Assets/sfx/v-talagan-intro.mp3": {
+    "bytes": 16762,
+    "sha256": "e22f617513423604b09a23183eae988f5d819c0661a0c53ba64a749e05c3eff4"
+  },
+  "Assets/sfx/v-talagan-attack1.mp3": {
+    "bytes": 15979,
+    "sha256": "decd9f6eac0e959cc6ddc48c27d8f09dba74f8e1e45eb8f7d3a872a871e78a0a"
+  },
+  "Assets/sfx/v-talagan-attack2.mp3": {
+    "bytes": 19636,
+    "sha256": "f51b1d087e48dcb12db710b074424ddb3ade48d24732832ccd5e5fa0700ea8c4"
+  },
+  "Assets/sfx/v-talagan-hit1.mp3": {
+    "bytes": 18330,
+    "sha256": "fa9d3f268573e2a07396079777fbb26bbc5fa811d60778b7d85cbf0914d75610"
+  },
+  "Assets/sfx/v-talagan-hit2.mp3": {
+    "bytes": 14150,
+    "sha256": "b1ec39f2d2838f52886abfd273bcbc895852f0f7a4bd81da0f206bdfb1524d92"
+  },
+  "Assets/sfx/v-talagan-hit3.mp3": {
+    "bytes": 15456,
+    "sha256": "4131044b329d01fb2c3dabc0ba9d9e79e29faa35884f96a7846380f2b324b97c"
+  },
+  "Assets/sfx/v-talagan-special.mp3": {
+    "bytes": 14934,
+    "sha256": "a3382f2e5d2412c8f70bc3d695d2fa82212270778f9177a6b58e94a57f99b752"
+  },
+  "Assets/sfx/v-talagan-ko.mp3": {
+    "bytes": 17285,
+    "sha256": "10dfaf40effd6d67504c1c6c0ea05ea96a6d22eca0ea73e05a0dc7d25f20a19e"
+  },
+  "Assets/sfx/v-talagan-victory.mp3": {
+    "bytes": 16501,
+    "sha256": "c94f78a55559647b9a53a5206228db33240258873ca646fd2b7fbb4d58169c22"
+  },
+  "Assets/sfx/v-talagan-defeat.mp3": {
+    "bytes": 16762,
+    "sha256": "a448ea1d0ada67e0f5b175446f83aa869b50ecba8e89e2543033bbb5503718dc"
+  },
+  "Assets/sfx/v-vayu-intro.mp3": {
+    "bytes": 19375,
+    "sha256": "800c1eb5760481d30b42988e2f0235bef219cbacc9b6726b2fa7d5f679ad81d7"
+  },
+  "Assets/sfx/v-vayu-attack1.mp3": {
+    "bytes": 13105,
+    "sha256": "1cd9cc2719106ea0e9b864b1fa999be898623f22de94edb12acfccc7413363cf"
+  },
+  "Assets/sfx/v-vayu-attack2.mp3": {
+    "bytes": 15718,
+    "sha256": "f5f02c6bab1ee327ee58b051d00519954082d81bf124360bea6f75d1d09ad22d"
+  },
+  "Assets/sfx/v-vayu-hit1.mp3": {
+    "bytes": 13366,
+    "sha256": "cc5a685479bdd26258e44b0de998410c3963f8d48257bd37a4cf081f4d829a02"
+  },
+  "Assets/sfx/v-vayu-hit2.mp3": {
+    "bytes": 14673,
+    "sha256": "6e60e44373ec45a642ba5cd5c7934bc563c5b025b124f3b507f0a96609231faf"
+  },
+  "Assets/sfx/v-vayu-hit3.mp3": {
+    "bytes": 12844,
+    "sha256": "96f0a32eedab1034d788031cc7e6bdadb30cb9689e3a1386a1c1abde414f9a00"
+  },
+  "Assets/sfx/v-vayu-special.mp3": {
+    "bytes": 14150,
+    "sha256": "737c4c8768062a4c73bf6f662be2b1ee903a121df336519ad031d96e52c51838"
+  },
+  "Assets/sfx/v-vayu-ko.mp3": {
+    "bytes": 17024,
+    "sha256": "e2d6ee1ea3d32185ef27414c992e26273a55e26995a611f8b1f7732eb04536d3"
+  },
+  "Assets/sfx/v-vayu-victory.mp3": {
+    "bytes": 18330,
+    "sha256": "677c8f8da19f09e1b8ae9e416b98bdeaa3f4d462a10867dcf1893ba14c68d727"
+  },
+  "Assets/sfx/v-vayu-defeat.mp3": {
+    "bytes": 18069,
+    "sha256": "25e688ca0a693056ee98d9a241c5ef848bb61db401f16010d025977f8f3f42fa"
+  },
+  "Assets/sfx/v-venus-intro.mp3": {
+    "bytes": 27629,
+    "sha256": "178d87977e72d15e370b6899f4fc3f13aef471b37a82e667b5409c92c021c2ce"
+  },
+  "Assets/sfx/v-venus-attack1.mp3": {
+    "bytes": 5373,
+    "sha256": "0c77c3c266decb42bcf5ba4c66776fa3cf2771e1e0ae58444eb0c8cf341c2e72"
+  },
+  "Assets/sfx/v-venus-attack2.mp3": {
+    "bytes": 25435,
+    "sha256": "b61e36c2c004fbf68aab3008ff7dd070c0ec50eff62273a77ccafcc9544f10e3"
+  },
+  "Assets/sfx/v-venus-hit1.mp3": {
+    "bytes": 21673,
+    "sha256": "f680e6a81cdb5b8c05d9037c20d4084ee1bb668021cd1fa95c2718f843ab6f40"
+  },
+  "Assets/sfx/v-venus-hit2.mp3": {
+    "bytes": 21046,
+    "sha256": "1ced5d520308a523a78bbd50e93404af5b6545bf23e75417d96a7fa1789338d1"
+  },
+  "Assets/sfx/v-venus-hit3.mp3": {
+    "bytes": 10388,
+    "sha256": "8aa4219dccc0bce234f48927f512cc7d2520581c1030c389de8dc23723a6232b"
+  },
+  "Assets/sfx/v-venus-special.mp3": {
+    "bytes": 13209,
+    "sha256": "e9d33d9eb158b638a1e65b619c2f210c64564c0ec5ab9d4710ad527e3f7364ed"
+  },
+  "Assets/sfx/v-venus-ko.mp3": {
+    "bytes": 16030,
+    "sha256": "832c4dcacb9c9c37bb839a9af22b77d6416eb3174714aa2d908bfe18cbdfec81"
+  },
+  "Assets/sfx/v-venus-victory.mp3": {
+    "bytes": 11955,
+    "sha256": "0013dcc4b7bbc4e8cb77b3bd8a9a57018ff91ceaec2bea1f12b1d0e5cfa46898"
+  },
+  "Assets/sfx/v-venus-defeat.mp3": {
+    "bytes": 12582,
+    "sha256": "8ba00ef952d655c0d6f4385274e56a48a8f2144ceb97eba3f98b4fd65d05117f"
+  },
+  "Assets/sfx/v-yaksha-intro.mp3": {
+    "bytes": 17546,
+    "sha256": "af65da915b145c15911deafab111c258ae8e2cf3789e429cb0e2e289a90a82b9"
+  },
+  "Assets/sfx/v-yaksha-attack1.mp3": {
+    "bytes": 12583,
+    "sha256": "a83b6496845755526cd7a6e540dcb3f8b98f4aceb20779650d8cf5034f0ce2c1"
+  },
+  "Assets/sfx/v-yaksha-attack2.mp3": {
+    "bytes": 14411,
+    "sha256": "9bf3fe47157f3cda8c86ea58a3ef869415ea001f3b8bf28f079a5396928c3deb"
+  },
+  "Assets/sfx/v-yaksha-hit1.mp3": {
+    "bytes": 15718,
+    "sha256": "e9dc1bde92ee72fabc3e78887ac74ecd0c0681a80f05e5a4c3b5e2aa0497e710"
+  },
+  "Assets/sfx/v-yaksha-hit2.mp3": {
+    "bytes": 12060,
+    "sha256": "6369001e987eef5e5cba4d3c5cedd2a9f7b728686add73869a55d29a87b0582f"
+  },
+  "Assets/sfx/v-yaksha-hit3.mp3": {
+    "bytes": 17285,
+    "sha256": "03dcbe0c738f15e9aca47939982fe14704ca020dca174683be4fa605f1cb2c0b"
+  },
+  "Assets/sfx/v-yaksha-special.mp3": {
+    "bytes": 17024,
+    "sha256": "50b9007ce94558650a02f2f12b8fedc469b4623b1220b3a330b3034eb42c0400"
+  },
+  "Assets/sfx/v-yaksha-ko.mp3": {
+    "bytes": 16501,
+    "sha256": "765b206adbbd7465307035b325ea6477da03266c1253e10e0932eaf7ef2ddf16"
+  },
+  "Assets/sfx/v-yaksha-victory.mp3": {
+    "bytes": 18069,
+    "sha256": "6d496dce2174d2eacd851b8af4b5d4855ec42c3dba95f9d90210c07357d789c2"
+  },
+  "Assets/sfx/v-yaksha-defeat.mp3": {
+    "bytes": 14411,
+    "sha256": "0a6a478a0055da3c798c406c11b11ad1166ee6f1343a5c28903c5d7472ba4cfe"
+  },
+  "Assets/sfx/v-whiro-intro.mp3": {
+    "bytes": 20942,
+    "sha256": "1c077c4732a211e65203626bf59664a7aca68f3fe44862626a6c4445159524d1"
+  },
+  "Assets/sfx/v-whiro-attack1.mp3": {
+    "bytes": 14673,
+    "sha256": "ed943d9211301b2b35d26f84c7144a34b069d62ed5ca67ff5f121384f05e16a6"
+  },
+  "Assets/sfx/v-whiro-attack2.mp3": {
+    "bytes": 12583,
+    "sha256": "537af750301155b8cabdfbc077b07c25badb0c6fe6d882fd2b17cc95a697f112"
+  },
+  "Assets/sfx/v-whiro-hit1.mp3": {
+    "bytes": 12322,
+    "sha256": "02bb05d2221d1246ca9081e615e7b74dec989f36c092ab8361e3056412fb45ea"
+  },
+  "Assets/sfx/v-whiro-hit2.mp3": {
+    "bytes": 10754,
+    "sha256": "9cc9bfc80291c3d6ca9218447c0664be8da4b53905370b5d61a181eca6aab544"
+  },
+  "Assets/sfx/v-whiro-hit3.mp3": {
+    "bytes": 8664,
+    "sha256": "399f189b767145eec4db86871eb42ecc4fd1a500038c8526040b337343643dc0"
+  },
+  "Assets/sfx/v-whiro-special.mp3": {
+    "bytes": 17807,
+    "sha256": "6f9f8acd4190eeed9d7326f09c727b355cce910fe145290be2f40d6c6a77799c"
+  },
+  "Assets/sfx/v-whiro-ko.mp3": {
+    "bytes": 13628,
+    "sha256": "d827d3b4f7dc8fcfebd711c4cacfafece56e5d52011f122cdba14a4494ab8dca"
+  },
+  "Assets/sfx/v-whiro-victory.mp3": {
+    "bytes": 17546,
+    "sha256": "77eba4e8908acde867a4b9da4e0ec167aac7f521d26a83aaa61b66db77966df8"
+  },
+  "Assets/sfx/v-whiro-defeat.mp3": {
+    "bytes": 11538,
+    "sha256": "9589a62c5a742713d81c191883424d82d086b8715c83141e8c291e6e478ec27f"
+  },
+  "Assets/sfx/v-rahu-intro.mp3": {
+    "bytes": 15979,
+    "sha256": "7dbe75c5976a0af8dd6a50c569053ae6fa202108f31e5d8f667ddb5cbd466a7c"
+  },
+  "Assets/sfx/v-rahu-attack1.mp3": {
+    "bytes": 14934,
+    "sha256": "bf8083b5dd48d115727e92e9e28ef004892c48928c29d11ab23dd061990d63c2"
+  },
+  "Assets/sfx/v-rahu-attack2.mp3": {
+    "bytes": 16501,
+    "sha256": "8a8db46067a9a63c1f9e57d15e4f9e2540771c79cdfa208408623c591bc41a2e"
+  },
+  "Assets/sfx/v-rahu-hit1.mp3": {
+    "bytes": 14150,
+    "sha256": "e7d5a19d3762de0a6c6ff8624b356ebbeacfe19d4ba6632e8396f042eef7bea9"
+  },
+  "Assets/sfx/v-rahu-hit2.mp3": {
+    "bytes": 14673,
+    "sha256": "b8abf769f23df326c13b682949dd76ec703c9553cf137bbc59c30926d5136d9a"
+  },
+  "Assets/sfx/v-rahu-hit3.mp3": {
+    "bytes": 15718,
+    "sha256": "847269362898b8ab296dbc30c04f1f2ab778afbeabfe2a321a2bacf46988bb66"
+  },
+  "Assets/sfx/v-rahu-special.mp3": {
+    "bytes": 15195,
+    "sha256": "fc765e53dba8c01e8e426c13bd457148b9f30c5f3c70ea020de5fd0fa9c91f5d"
+  },
+  "Assets/sfx/v-rahu-ko.mp3": {
+    "bytes": 15979,
+    "sha256": "a6508c6c07179c576eb4016985a977ff8648eca73dc3743bb37b57668bf112c4"
+  },
+  "Assets/sfx/v-rahu-victory.mp3": {
+    "bytes": 14411,
+    "sha256": "2ccba9d8e693dc4ac8255bcfad1257ee6c5a7512e80529f2231d4e1b4937ee69"
+  },
+  "Assets/sfx/v-rahu-defeat.mp3": {
+    "bytes": 15718,
+    "sha256": "f1906d7c83e319efb11b472a5c5cd5c079ac2f7a68e5afd02fd087f5900f1a32"
+  },
+  "Assets/sfx/v-falak-intro.mp3": {
+    "bytes": 18069,
+    "sha256": "184c186297d424aa5e8fbbbeb7eb471769584f31d2d7c764d8cf7295f453673d"
+  },
+  "Assets/sfx/v-falak-attack1.mp3": {
+    "bytes": 14934,
+    "sha256": "53e2ff765bd948801106871597a5699bfb456c4c480034b45bf145a7d6f8aa60"
+  },
+  "Assets/sfx/v-falak-attack2.mp3": {
+    "bytes": 15718,
+    "sha256": "4e1886d9c87ba836b55c1874e658fe1a00e0f74cc36b3525d1aa6dcdc1b718fd"
+  },
+  "Assets/sfx/v-falak-hit1.mp3": {
+    "bytes": 14150,
+    "sha256": "561449e44a8a56f9835a7bd4e885d3d5e0b660185204feaec1f89abc3ccfabea"
+  },
+  "Assets/sfx/v-falak-hit2.mp3": {
+    "bytes": 14411,
+    "sha256": "eb118b27fbf85020c29e0bfc4578039795f810f7073dbb01c28f2f30fecaa8c1"
+  },
+  "Assets/sfx/v-falak-hit3.mp3": {
+    "bytes": 13105,
+    "sha256": "2f716ea0e1d7579ed3d0ddde285e66fb805401d7583e46314f31a31d611a0152"
+  },
+  "Assets/sfx/v-falak-special.mp3": {
+    "bytes": 18330,
+    "sha256": "b841ecf4981e5bf7eeff7da491b76c9b54e04458961456ab6d071b6cdad5938b"
+  },
+  "Assets/sfx/v-falak-ko.mp3": {
+    "bytes": 15979,
+    "sha256": "6f8a3c7a9f3074e9e37b143ececaa8d26f39e5983a0a2e2488e9c3c9a346c491"
+  },
+  "Assets/sfx/v-falak-victory.mp3": {
+    "bytes": 15979,
+    "sha256": "110e11ccddde253c9d97b264a4d45b7bfbf2cd95350e85e2fa8207f33caa9ca0"
+  },
+  "Assets/sfx/v-falak-defeat.mp3": {
+    "bytes": 17024,
+    "sha256": "24c59a8e8fc1440f488615095b970ed5072b70201e814f61a4eaa5b458fe8b0d"
+  },
+  "Assets/sfx/v-mictlantecuhtli-intro.mp3": {
+    "bytes": 18591,
+    "sha256": "cf58a582966faaa739f1a7acd2bf21397814c0ba4a3bcc3b57bdbc86c8ddc9aa"
+  },
+  "Assets/sfx/v-mictlantecuhtli-attack1.mp3": {
+    "bytes": 13105,
+    "sha256": "d5f67fe4b057d55bc7a51730a36adefdeae153bbd75e70115cd5c50134605ee8"
+  },
+  "Assets/sfx/v-mictlantecuhtli-attack2.mp3": {
+    "bytes": 12060,
+    "sha256": "61adea74233777ff7111eba06a970e7290b798def18a528234c4e983603b2fc2"
+  },
+  "Assets/sfx/v-mictlantecuhtli-hit1.mp3": {
+    "bytes": 13105,
+    "sha256": "28eb16042c59f86a0757a8d22d4876232f0e5b42496f62ccba470e37bcc68b6d"
+  },
+  "Assets/sfx/v-mictlantecuhtli-hit2.mp3": {
+    "bytes": 14934,
+    "sha256": "7737101081e70498295a90130db41bc1d3901f8728aac5ffdcc76554abf0aba8"
+  },
+  "Assets/sfx/v-mictlantecuhtli-hit3.mp3": {
+    "bytes": 15195,
+    "sha256": "9c0b1657f98564b9cd27404536c041ab583f3650524ec543bbbf229e01f06683"
+  },
+  "Assets/sfx/v-mictlantecuhtli-special.mp3": {
+    "bytes": 18330,
+    "sha256": "ab47f5c8f6552ea50209d9e7086ee1839adb171154736ab45985b36c65bd3c60"
+  },
+  "Assets/sfx/v-mictlantecuhtli-ko.mp3": {
+    "bytes": 15195,
+    "sha256": "318a04c3eccdc3d3912133e983d20a396920a1f1b9ad3dd594e11ad622e8e659"
+  },
+  "Assets/sfx/v-mictlantecuhtli-victory.mp3": {
+    "bytes": 16501,
+    "sha256": "15ceacd4e4584c262ac35fe482ea284d749ad68b740e8452d25d15301c787461"
+  },
+  "Assets/sfx/v-mictlantecuhtli-defeat.mp3": {
+    "bytes": 18069,
+    "sha256": "da33808bb8f31d3aab40d235ad045fe856865cc81d2f7e4d9631aa636cc2277d"
+  },
+  "Assets/sfx/ann-glorious.mp3": {
+    "bytes": 17285,
+    "sha256": "d558d4dad0ad187bfd6de330973ba37e412ea5c970cdb84a70c1d747545cb3d1"
+  },
+  "Assets/sfx/ann-select.mp3": {
+    "bytes": 18069,
+    "sha256": "677e1242db453a51eebf431389be7853b6ef159ad762cf21ea9f4190e5e50df4"
+  },
+  "Assets/sfx/ann-options.mp3": {
+    "bytes": 17024,
+    "sha256": "11c3015611abe0bbb0b359a9a61861a51909c488a149ddfcc987c2aa8a37d45e"
+  },
+  "Assets/sfx/ann-config.mp3": {
+    "bytes": 18591,
+    "sha256": "d572ef2a4b50c339a1cf1749233fd3b084b07b5b9e669fbccfeaf1b4321707cd"
+  },
+  "Assets/sfx/ann-player-one.mp3": {
+    "bytes": 17024,
+    "sha256": "13ea2ba7faf4e07d2c9f6d64ea739a3a6f18e47463778e2093aed30ede1a86df"
+  },
+  "Assets/sfx/ann-player-two.mp3": {
+    "bytes": 18069,
+    "sha256": "bc4b85527185f9671ec7a65dee5b099ba1ef0574666b3258c266b282eaf525a8"
+  },
+  "Assets/sfx/ann-cpu.mp3": {
+    "bytes": 19113,
+    "sha256": "b93b66baa6e1f390c74e1d153992ff42d947f00d5a0b49156d67a62bfaf8b682"
+  },
+  "Assets/sfx/ann-versus.mp3": {
+    "bytes": 13523,
+    "sha256": "a981365184c0595cf92d9e5fb5375fbfa0d4a75910795001e667bd7c88f5be0a"
+  },
+  "Assets/sfx/ann-round-one.mp3": {
+    "bytes": 24181,
+    "sha256": "4a68b15c2cf705a4dde0c777a1e85707eb2eb1758c2665c59e966c1d1dfb2b44"
+  },
+  "Assets/sfx/ann-round-two.mp3": {
+    "bytes": 25435,
+    "sha256": "b02ebaf5fef32afc1c72ad5b8b8cb51d7a503ee1d2975172c54891b54a84558f"
+  },
+  "Assets/sfx/ann-round-three.mp3": {
+    "bytes": 24494,
+    "sha256": "84e378151cb9cace5925e91fd7fb0001274aaa1ad6397b094b1fb375e5bc2490"
+  },
+  "Assets/sfx/ann-fight.mp3": {
+    "bytes": 26062,
+    "sha256": "bba7d84935dd94c820b1a0060a3712998b387157d06740d07c2cfa4580b921c6"
+  },
+  "Assets/sfx/ann-knockout.mp3": {
+    "bytes": 16501,
+    "sha256": "ca48cf9329d181c24b0f544fa3d94b1805940a92f66283dc1c67f85f5e42168c"
+  },
+  "Assets/sfx/ann-victory.mp3": {
+    "bytes": 18330,
+    "sha256": "ba18a2fed1a5dec5c10aeb5451c9d7ddcb74d166c6978478ef92489101ff831a"
+  },
+  "Assets/sfx/ann-defeat.mp3": {
+    "bytes": 14934,
+    "sha256": "c0c80855ab4330b742d1702bfde6467bb43230c5799833d4b8947a8f94798a6d"
+  },
+  "Assets/sfx/ann-draw.mp3": {
+    "bytes": 18069,
+    "sha256": "ca88e63cb9eaf9ee8cfea73d06eae1a17a20e37064cd1bdf0ee385e0dabb40ad"
+  },
+  "Assets/sfx/ann-player-one-wins.mp3": {
+    "bytes": 17546,
+    "sha256": "0892687a37c00f78d9470fc8993e4b5172f2d422af1ea501c47dbef0f0a45485"
+  },
+  "Assets/sfx/ann-player-two-wins.mp3": {
+    "bytes": 17285,
+    "sha256": "2be0350e1eb58dfe83f1490b9e5341c63fa6f1fecbe3f669a6cc8d91f0d218b1"
+  },
+  "Assets/sfx/ann-champion.mp3": {
+    "bytes": 15718,
+    "sha256": "f47f456513c2c440eca374fdb347003510db1fbde714bb0de40b20d283b0e9fc"
+  },
+  "Assets/sfx/ann-time-up.mp3": {
+    "bytes": 17807,
+    "sha256": "7930a8382f3cea7078ca27283c58b57a3b414bbad4fc01ba1b0b5895bbe1a1db"
+  },
+  "Assets/sfx/ann-arena.mp3": {
+    "bytes": 18069,
+    "sha256": "e8b38515fd98480c9f720e1e238c10eaa4e65f4991183c4d38c6390fac62df60"
+  },
+  "Assets/sfx/ann-pause.mp3": {
+    "bytes": 16762,
+    "sha256": "c8e4b60626b91147a025f5da7262779d69996565beee592e390fc59756db2109"
+  },
+  "Assets/sfx/ann-resume.mp3": {
+    "bytes": 17285,
+    "sha256": "f3dc855571507ddfa8a5893548150642c861c1b4d6c32ee1f0262cffdb5c6b73"
+  },
+  "Assets/sfx/ann-continue.mp3": {
+    "bytes": 15718,
+    "sha256": "ecb568ddf4915fbd332fe5912a10c82730358e746f3bb8cc4b38038ef16c4754"
+  },
+  "Assets/sfx/sfx-punch.mp3": {
+    "bytes": 5686,
+    "sha256": "c41af97424fd12a8b4c74df31037868c6b00882c38a8da12f607aa9f0da655ce"
+  },
+  "Assets/sfx/sfx-kick.mp3": {
+    "bytes": 5373,
+    "sha256": "31e3152b1cdd607cde8540ee98c87b13c41552804ed73c87b3a1c7cebf6b47a7"
+  },
+  "Assets/sfx/sfx-block.mp3": {
+    "bytes": 5373,
+    "sha256": "0fd6c359e15d6c3a7e546318b5549fb159ec355765bd5b3a823a1a5f595ebe05"
+  },
+  "Assets/sfx/sfx-whoosh.mp3": {
+    "bytes": 29823,
+    "sha256": "8059c68d8eecbc783cb9be83937df0a1e8ae637018c9fbb73da918f6846b3f1f"
+  },
+  "Assets/sfx/sfx-dash.mp3": {
+    "bytes": 30764,
+    "sha256": "64ae9065125d8409a690539291530c4244b0064285dbda329c207a161a561208"
+  },
+  "Assets/sfx/sfx-jump.mp3": {
+    "bytes": 30764,
+    "sha256": "5b37538995602824885a92e3095d537822c571c541be323dfbcb96fe02f3f57c"
+  },
+  "Assets/sfx/sfx-armour.mp3": {
+    "bytes": 13523,
+    "sha256": "24810ce091138b4edd0a4a6c0a0d42a4a1bac840e7a5c3183a37b3d6aa817f12"
+  },
+  "Assets/sfx/sfx-special.mp3": {
+    "bytes": 27002,
+    "sha256": "368363fcb30f102f4938c2964a1cbb1a6bf6b4fc4eb462699349b878bd3cce64"
+  },
+  "Assets/sfx/sfx-announcer.mp3": {
+    "bytes": 29823,
+    "sha256": "0f0859588a42e90cdc294d86577ca0a85466c24fde0b749698e796b155c48613"
+  },
+  "Assets/sfx/sfx-victory.mp3": {
+    "bytes": 10388,
+    "sha256": "46d7b8441cd063642d2011c08474ad9cf861715727fb4b7e301393ddca0b407f"
+  },
+  "Assets/sfx/sfx-defeat.mp3": {
+    "bytes": 11955,
+    "sha256": "04a0138d37b770824a5ac73e182fc7e563c8e7830638bf53e56982ae2822ca71"
+  },
+  "Assets/sfx/divine-baekho.mp3": {
+    "bytes": 26375,
+    "sha256": "22d50d2c1d6d3cbc354db9d23277b264b60f5ad35059e470c8d4075252e6ec2a"
+  },
+  "Assets/sfx/divine-cheongryong.mp3": {
+    "bytes": 35152,
+    "sha256": "b6435d992f425a35f9f8e060f611d8a3f83fb3a26b3d16910ff6b5736a43d9fc"
+  },
+  "Assets/sfx/divine-erawan.mp3": {
+    "bytes": 22927,
+    "sha256": "3841f81a972fcb7393e6da711492d8df9885cd2dceffd9a481f80c4d261e1347"
+  },
+  "Assets/sfx/divine-haetae.mp3": {
+    "bytes": 20106,
+    "sha256": "8fd54658cc9e6b7fcfbb2e063bb189ac22fef22f9a0de800691eac0970420bbf"
+  },
+  "Assets/sfx/divine-hanuman.mp3": {
+    "bytes": 22300,
+    "sha256": "ee8781283621d02d2506fcf168e14a05f6d04ba1ef3f4a9596833c1f3d31fd53"
+  },
+  "Assets/sfx/divine-hyeonmu.mp3": {
+    "bytes": 22300,
+    "sha256": "ae336aa5fa92c7863568a9a2b45adc66561804de55af38182ebe3af71588a56c"
+  },
+  "Assets/sfx/divine-jujak.mp3": {
+    "bytes": 23867,
+    "sha256": "021014c492e5e000a9f868fab4735db6d6aece18d2ec3bc98ebc847df8528301"
+  },
+  "Assets/sfx/divine-krating.mp3": {
+    "bytes": 34839,
+    "sha256": "11d4fa0e555cb908b1d57e1fa4cc441f62a6f168221e8c217dc5c0d12b0b9066"
+  },
+  "Assets/sfx/divine-ogun.mp3": {
+    "bytes": 31704,
+    "sha256": "903a44c8724b15f8122cc828669f84e7f469ecec9dbb9f2a6506b9f4b0339ba9"
+  },
+  "Assets/sfx/divine-payak.mp3": {
+    "bytes": 35152,
+    "sha256": "d308781ba3529dc79941287e39083f4611d77b93a74b8e1438c5976ef9f42cc5"
+  },
+  "Assets/sfx/divine-talagan.mp3": {
+    "bytes": 30137,
+    "sha256": "a4b982698e6a2e9dcccb8affe592791ccd1a60f6db08c5e14d058a1036d0ac5e"
+  },
+  "Assets/sfx/divine-vayu.mp3": {
+    "bytes": 35152,
+    "sha256": "51fd3a55d9c55f57d749a56dbc5d9ebecd820255b89e9fc68691a393427369fc"
+  },
+  "Assets/sfx/divine-malingee.mp3": {
+    "bytes": 26375,
+    "sha256": "f53b1fa1acef4f2469a6f6bbbed0fcc780b5da7ba276e1062d1eb36ec0cc0047"
+  },
+  "Assets/sfx/divine-dokkaebi.mp3": {
+    "bytes": 31077,
+    "sha256": "e0b8ba3ca9e755e98ad5313832d1914e529d95f43812e25b8637a3b4508823ff"
+  },
+  "Assets/sfx/divine-chaos.mp3": {
+    "bytes": 22300,
+    "sha256": "3c71755dc3eb62c2271be2f77581bb803a1fbc2f6fefb45e7d15a2d6b4a97c79"
+  },
+  "Assets/sfx/divine-yaksha.mp3": {
+    "bytes": 33898,
+    "sha256": "1793fcae4b9696ebe4358beebfc8c3512edcc99b6642167e7fa662d6b5b87d64"
+  },
+  "Assets/sfx/divine-falak.mp3": {
+    "bytes": 36719,
+    "sha256": "971732b351975ebb55f2bdeed093c35e5cec8f0b7e1917d89a898d8c37541d4c"
+  },
+  "Assets/sfx/divine-whiro.mp3": {
+    "bytes": 29823,
+    "sha256": "3463129699076bc368595a5de5b542390052b3a5efcc3545c77f1110c128d38c"
+  },
+  "Assets/sfx/divine-dumangan.mp3": {
+    "bytes": 36093,
+    "sha256": "0b3d0c1e9a1950983ab08b44641d76a047c96082d2c47a75ec829fda5c2a047f"
+  },
+  "Assets/sfx/divine-hachiman.mp3": {
+    "bytes": 22300,
+    "sha256": "16590ed6019fa150f1c7e46380e41262ffe56fd127c66168538898ab2bb35d2b"
+  },
+  "Assets/sfx/divine-hotei.mp3": {
+    "bytes": 35466,
+    "sha256": "03bdbf43e2c733cc42adf57c4b0c67de03759ac94535713e6f4a6c67de03679e"
+  },
+  "Assets/sfx/divine-sila.mp3": {
+    "bytes": 11328,
+    "sha256": "fe7e6c88b3b3c4416607bcd3921475d6c71e9ad550ee5f7ad1269175b58866ae"
+  },
+  "Assets/sfx/divine-venus.mp3": {
+    "bytes": 35466,
+    "sha256": "0f017c86336ec97de5cca8d3f7eb1b6eb9934c14be1ef75b22ebd672fc1f51fe"
+  },
+  "Assets/sfx/divine-rahu.mp3": {
+    "bytes": 36719,
+    "sha256": "8452659230916df7055c2102f60e162fba004408bfc8e0400e463696b983831f"
+  },
+  "Assets/sfx/divine-mictlantecuhtli.mp3": {
+    "bytes": 15404,
+    "sha256": "88f43ae0cbf52f0cfd80c9a0c6eb2f9a67c4f3007bb785534e43c9852c39aff4"
+  },
+  "Assets/sfx/divine-slash.mp3": {
+    "bytes": 34212,
+    "sha256": "3f03d3eca70a23daad148efc49671ec917bc2359a031fdbea3f5592a9a13ba39"
+  },
+  "Assets/sfx/divine-wave.mp3": {
+    "bytes": 18225,
+    "sha256": "0aeb5da6b73cd50457461ce2cefcbba0e40381e5051141d969613931e8648b32"
+  },
+  "Assets/sfx/divine-summon.mp3": {
+    "bytes": 35779,
+    "sha256": "2a576e7db77cd78a24bcfcaae0d558ca1e92617cb81ed154133841490455a583"
+  },
+  "Assets/sfx/sfx-menu-ding.mp3": {
+    "bytes": 4224,
+    "sha256": "24def1a2a658c530f4c408a03d30fdf59b0746d577fe82de5e087cb27856f1f0"
+  },
+  "Assets/sfx/ann-round-one-call.mp3": {
+    "bytes": 21046,
+    "sha256": "473d8732ceecc83ba8a1229562f8e7dcb03811795aef4b3aa30a6be44be69c2a"
+  },
+  "Assets/sfx/ann-round-two-call.mp3": {
+    "bytes": 21673,
+    "sha256": "81148eb0a961053b981ab53b565cca9ec596cd957d9884dceba3c5a083d84cfa"
+  },
+  "Assets/sfx/ann-tiebreaker-call.mp3": {
+    "bytes": 20106,
+    "sha256": "581e922d52984807ea8019181e45e62b81495fa625d79e3842c43aecbe320819"
+  },
+  "Assets/sfx/ann-name-baekho.mp3": {
+    "bytes": 27002,
+    "sha256": "1ca755a904d6af71e45fe98fd509397117960c33d43a12e741162e8c8132756c"
+  },
+  "Assets/sfx/ann-name-chaos.mp3": {
+    "bytes": 22300,
+    "sha256": "8ec3e884760eaad36d66d2cfbd500d0a2d0bd3d49fa5c09debcc6d72481f813c"
+  },
+  "Assets/sfx/ann-name-cheongryong.mp3": {
+    "bytes": 26688,
+    "sha256": "42dd8b4fdff7437cc89e1c235877b97fd1daac0ec03e08e0b1b6e1137e7fc1b5"
+  },
+  "Assets/sfx/ann-name-dokkaebi.mp3": {
+    "bytes": 24494,
+    "sha256": "0f1b020fd43c523eb49c54c007980368844be2d9bc3a8990a4afbb3706add5b3"
+  },
+  "Assets/sfx/ann-name-dumangan.mp3": {
+    "bytes": 28569,
+    "sha256": "ab55c2495993ade827b279d3ae15a4676f44e859161b4faa76e9978b0be18b4d"
+  },
+  "Assets/sfx/ann-name-erawan.mp3": {
+    "bytes": 28883,
+    "sha256": "eea47766869006bf35d7da65f73eaabe6ccb5a6de963ce29a54b33f06373e72c"
+  },
+  "Assets/sfx/ann-name-hachiman.mp3": {
+    "bytes": 24494,
+    "sha256": "03d2973e04074f5c940900e8a736e13610221edd55dbe19a8a661c293342361d"
+  },
+  "Assets/sfx/ann-name-haetae.mp3": {
+    "bytes": 26375,
+    "sha256": "ad91e758f17e6cdc0bd2692173e19d6ec54fc97a67230c06e04939d54e147650"
+  },
+  "Assets/sfx/ann-name-hanuman.mp3": {
+    "bytes": 26062,
+    "sha256": "1f5a4adf86d7a7a75c2b2a7ef5fa1e6cd344c75dfbce679b331458558dfcc9ca"
+  },
+  "Assets/sfx/ann-name-hotei.mp3": {
+    "bytes": 24181,
+    "sha256": "3dc291a65be9640861c8b0fe3e0ca1d733b3e0152558f63cafa56c52bfd9d790"
+  },
+  "Assets/sfx/ann-name-hyeonmu.mp3": {
+    "bytes": 22927,
+    "sha256": "b3179345df00a74776904f36fb07b5e38fbb9c3d1e20f11797de1052f0c46610"
+  },
+  "Assets/sfx/ann-name-jujak.mp3": {
+    "bytes": 21673,
+    "sha256": "24b21c7827029ef4dc91b945f1d025d414fec2d683cca3c2fec36207b6c6d572"
+  },
+  "Assets/sfx/ann-name-krating.mp3": {
+    "bytes": 22300,
+    "sha256": "f897f4bf554f44f37f560ac645349bf4eb6f2dbcc5204b1888b639261e1ccebc"
+  },
+  "Assets/sfx/ann-name-malingee.mp3": {
+    "bytes": 26375,
+    "sha256": "9faf1d3b41a87884aae0146e76debdc44db5327c32151956dff72ca4df75e48f"
+  },
+  "Assets/sfx/ann-name-ogun.mp3": {
+    "bytes": 22613,
+    "sha256": "0057dba7fd127ccf196ad1dfa977d0fb3f313e385425272be2ac693aef21478c"
+  },
+  "Assets/sfx/ann-name-payak.mp3": {
+    "bytes": 21986,
+    "sha256": "32e8dcfec38b048b05c602728f1f3fa13c6d4caabd59bc7af34b2d27a337d853"
+  },
+  "Assets/sfx/ann-name-sila.mp3": {
+    "bytes": 25121,
+    "sha256": "1826a50a3610693e3aeacd110031fbfb43eb420c64b8e4381669e7df288e6fd4"
+  },
+  "Assets/sfx/ann-name-talagan.mp3": {
+    "bytes": 23240,
+    "sha256": "1355337a57cf84b75b85ed5642a3e336871f7637bef57b03a5b0901b5cf1c194"
+  },
+  "Assets/sfx/ann-name-vayu.mp3": {
+    "bytes": 25748,
+    "sha256": "004ce27627ca5b2772770339f2d27960417917bb45bff94891bf2809d6b674ed"
+  },
+  "Assets/sfx/ann-name-venus.mp3": {
+    "bytes": 22613,
+    "sha256": "e19cd74097bbb001dae8807da319d9e4a54468696cf62d5bf8d06c63db766352"
+  },
+  "Assets/sfx/ann-name-yaksha.mp3": {
+    "bytes": 26688,
+    "sha256": "ff90b81b039da4ae1c59928ad2a6f6c3166bba1e6c4927330d8c01bfe28384f5"
+  },
+  "Assets/sfx/ann-name-whiro.mp3": {
+    "bytes": 20733,
+    "sha256": "f89a1d735725b0fd46fa6100647c07e822f01ca2719278264375a4d83f096e52"
+  },
+  "Assets/sfx/ann-name-rahu.mp3": {
+    "bytes": 25121,
+    "sha256": "b22b98c324e40a14a8780373dc0937caba0f71dd93865ffcae89ac39fd0a2097"
+  },
+  "Assets/sfx/ann-name-falak.mp3": {
+    "bytes": 13523,
+    "sha256": "b1557f062570d3df65247dd003783b674d7f0de5a2affaaca4e32fec21bef369"
+  },
+  "Assets/sfx/ann-name-mictlantecuhtli.mp3": {
+    "bytes": 27629,
+    "sha256": "bc5e7640bcb03fa9d9c6e7b4557fd6af54fa428759c4f9915e7676445775d2a2"
+  },
+  "Assets/studio/chatgpt.webp": {
+    "bytes": 16996,
+    "sha256": "f445ca9668aecfaeefc26709b2325570c30fa7fced3977e235f46ae54efdebf4"
+  },
+  "Assets/studio/studio.webp": {
+    "bytes": 55078,
+    "sha256": "465b5b411109b2b358b3ae63f3967eebfe0a0d7d45f300b690253736a3a45dce"
+  },
+  "Assets/studio/plate.webp": {
+    "bytes": 1968034,
+    "sha256": "8d453e66a1ba0455fbc548fb772132f6506cd8f1b8364d9067140792463b37ba"
+  },
+  "Assets/music/arena-celestial.mp3": {
+    "bytes": 1179306,
+    "sha256": "23be998dc35f908707fc966bbf1117b5a6f89f9f864e33ab407806af64099251"
+  },
+  "Assets/music/arena-storm.mp3": {
+    "bytes": 1281180,
+    "sha256": "ce62cf8e9bd0efdf7d2ca3964acf93055620813a3ac57318a57e13ac0705f9fa"
+  },
+  "Assets/music/arena-prism.mp3": {
+    "bytes": 1281180,
+    "sha256": "c377d15248bb47d19031e586750667ed6a006d09b0261c8ab2fd6c137fcc7af9"
+  },
+  "Assets/music/title-overdrive.mp3": {
+    "bytes": 1537296,
+    "sha256": "3aa72cc7f43a4431537ef997a4511a15adfd524c54b94e1360232bebc1022130"
+  },
+  "Assets/music/arena-wild.mp3": {
+    "bytes": 1281181,
+    "sha256": "a0e17e8eb610ca453d657841640658e40f2221e27dc5e7588deb12b8d45bbda9"
+  },
+  "Assets/music/title-glorious.mp3": {
+    "bytes": 961441,
+    "sha256": "095e96132b07256d5e3d90f0b0b99a955f4ea2aa085b46f3dcd43fa4cea5fcee"
+  },
+  "Assets/music/boss.mp3": {
+    "bytes": 1281164,
+    "sha256": "660a9c033db21b0dc15e927e805e6968964d073fc9da76aea860e203afec7862"
+  },
+  "Assets/music/arena-b.mp3": {
+    "bytes": 1281164,
+    "sha256": "9c7e58eb8ca27eeee1de9be9b9631d0c815e432189fc51b39fbd424cd23a187b"
+  },
+  "Assets/music/arena-a.mp3": {
+    "bytes": 1281164,
+    "sha256": "d92be1d47b9f2a3220eb26fb9f2ae707f7d4ceb15272d74d3592699edec79866"
+  },
+  "Assets/music/arena-steel.mp3": {
+    "bytes": 1281180,
+    "sha256": "eca753fbc7cc9cfee17f7d0c0c5d9e87d63387c2a35ea2d0b80c0b1ef590ad78"
+  },
+  "Assets/music/menu.mp3": {
+    "bytes": 641324,
+    "sha256": "ce87f2ee3d732e78d124f36ec91c8a35aff992788f15d9dbe67473524ea5786c"
+  },
+  "Assets/music/champion.mp3": {
+    "bytes": 481311,
+    "sha256": "a9e6acfcb52f0deb10d06244b4f10e2a411bc3756a62473a506bb4272a2728b2"
+  },
+  "Assets/music/arena-neon.mp3": {
+    "bytes": 1281176,
+    "sha256": "3fc684e1e4c1e130512aa90a66ec0ca469080825dc17f40e1472bd52d3767ea0"
+  },
+  "Assets/music/boss-phantasm.mp3": {
+    "bytes": 1281183,
+    "sha256": "50fef0c9a8447b984e8fb72cac7edf3737bc34c5ef993639ac8266c17cba706c"
+  },
+  "Assets/arenas/hotei.mp4": {
+    "bytes": 3256134,
+    "sha256": "c089ecebb6fc8a79c6f7329bcfcf69e27c1b9beb4e7f70f41f76521d33f9e2d5"
+  },
+  "Assets/arenas/sila.mp4": {
+    "bytes": 6483187,
+    "sha256": "d88085abd92cfa2dedc78fd71565ea16a2a32d412a86363c30554bc3bfc524f4"
+  },
+  "Assets/arenas/seoul-waterside.mp4": {
+    "bytes": 4460531,
+    "sha256": "6989040373e97be815fff49bd5e8419379e37f7f0cff2cb1843a1629aaa93e1e"
+  },
+  "Assets/arenas/erawan.mp4": {
+    "bytes": 5611246,
+    "sha256": "384d1c02bf0676ceb3975ccbd2e3f348545a801f205506cf5d2ff625fcd06e0f"
+  },
+  "Assets/arenas/hotei-alternate.webm": {
+    "bytes": 952017,
+    "sha256": "f5365889f61bef0c100f315addc0eaa943a335e0b83ef4938da5b94737533c4a"
+  },
+  "Assets/arenas/krating.mp4": {
+    "bytes": 7396839,
+    "sha256": "1fc9749a4f7a374e84d16d274cfea553ee12a4f312329911100e8588924b3afb"
+  },
+  "Assets/arenas/chaos.mp4": {
+    "bytes": 3533301,
+    "sha256": "4255523d6be42dd87083cf46021db81ad8f8fe0a6090a20bb98099589404d743"
+  },
+  "Assets/font/glorious-display.ttf": {
+    "bytes": 106364,
+    "sha256": "3219b6922fc6d3ff63f553450b8c06902afbffe50174b51cbda8cd9790ab94a2"
+  }
+}
